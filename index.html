@@ -27,8 +27,6 @@
       display:flex;
       flex-direction:column;
     }
-
-    /* خلفية تواكب رؤية المدرسة (المواطنة + مهارات المستقبل) بتفاصيل إلكترونية فائقة النعومة */
     body::before{
       content:"";
       position:fixed;inset:0;
@@ -42,8 +40,6 @@
       background-size: auto, auto, auto, 48px 48px, 48px 48px, auto;
       z-index:-2;
     }
-
-    /* 1) الواجهة الترحيبية */
     #welcome{
       position:fixed;inset:0;
       display:flex;flex-direction:column;
@@ -56,823 +52,441 @@
       -webkit-overflow-scrolling:touch;
       transition:opacity .6s cubic-bezier(0.4, 0, 0.2, 1), transform .6s cubic-bezier(0.4, 0, 0.2, 1);
     }
-    #welcome.hidden{
-      opacity:0;
-      transform:scale(1.05);
-      pointer-events:none;
-      display:none;
-    }
-
-    /* خلفية فنية للصورة في شاشة الترحيب بشفافية ناعمة وعصرية */
+    #welcome.hidden{opacity:0;transform:scale(1.05);pointer-events:none;display:none;}
     .welcome-bg-art {
-      position:absolute;
-      inset:0;
+      position:absolute;inset:0;
       background-image:url("https://moeom-my.sharepoint.com/personal/mohamed7732_moe_om/_layouts/15/download.aspx?share=cQpUcxdbStSvQoe3cB59CV%2DGEgUD%2DYcc8phjF%2D8cqgxdjVYdHg");
-      background-size:cover;
-      background-position:center;
-      opacity:0.28;
-      filter:brightness(1.05) contrast(1.1);
-      mix-blend-mode:luminosity;
-      pointer-events:none;
-      z-index:0;
+      background-size:cover;background-position:center;
+      opacity:0.28;filter:brightness(1.05) contrast(1.1);
+      mix-blend-mode:luminosity;pointer-events:none;z-index:0;
       mask-image:radial-gradient(ellipse at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 90%);
       -webkit-mask-image:radial-gradient(ellipse at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 90%);
     }
-
     .welcome-content-layer {
-      position:relative;
-      z-index:1;
-      display:flex;
-      flex-direction:column;
-      align-items:center;
-      justify-content:center;
-      width:100%;
+      position:relative;z-index:1;display:flex;flex-direction:column;
+      align-items:center;justify-content:center;width:100%;
     }
-
     .badge-tag{
       background:linear-gradient(135deg, rgba(201,162,39,.18), rgba(0,224,198,.12));
-      border:1px solid rgba(201,162,39,.65);
-      color:var(--gold-light);
-      padding:6px 20px;
-      border-radius:30px;
-      font-size:clamp(0.8rem, 1.8vw, 0.95rem);
-      font-weight:700;
-      margin-bottom:14px;
-      box-shadow:0 4px 15px rgba(0,0,0,0.25), inset 0 0 12px rgba(201,162,39,0.2);
-      letter-spacing:0.3px;
+      border:1px solid rgba(201,162,39,.65);color:var(--gold-light);
+      padding:6px 20px;border-radius:30px;
+      font-size:clamp(0.8rem, 1.8vw, 0.95rem);font-weight:700;margin-bottom:14px;
+      box-shadow:0 4px 15px rgba(0,0,0,0.25), inset 0 0 12px rgba(201,162,39,0.2);letter-spacing:0.3px;
     }
-
     .welcome-title{
-      font-size:clamp(1.5rem, 4.5vw, 2.8rem);
-      font-weight:900;
-      margin-bottom:8px;
+      font-size:clamp(1.5rem, 4.5vw, 2.8rem);font-weight:900;margin-bottom:8px;
       background:linear-gradient(90deg, #ffdf79, var(--neon), #ffffff, var(--gold));
-      background-size:250% auto;
-      -webkit-background-clip:text;background-clip:text;
-      -webkit-text-fill-color:transparent;
-      animation:shine 5s ease-in-out infinite alternate;
-      line-height:1.25;
-      text-shadow:0 0 35px rgba(0,224,198,0.2);
+      background-size:250% auto;-webkit-background-clip:text;background-clip:text;
+      -webkit-text-fill-color:transparent;animation:shine 5s ease-in-out infinite alternate;
+      line-height:1.25;text-shadow:0 0 35px rgba(0,224,198,0.2);
     }
     @keyframes shine{0%{background-position:0% center}100%{background-position:100% center}}
-
-    /* تصميم الشعار العصري المتطور */
     .school-logo-wrap{
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      margin-bottom:18px;
-      position:relative;
-      width:clamp(125px, 20vw, 165px);
-      height:clamp(125px, 20vw, 165px);
-      flex-shrink:0;
+      display:flex;align-items:center;justify-content:center;margin-bottom:18px;position:relative;
+      width:clamp(125px, 20vw, 165px);height:clamp(125px, 20vw, 165px);flex-shrink:0;
     }
     .school-logo-wrap::before{
-      content:"";
-      position:absolute;
-      inset:-8px;
-      border-radius:50%;
-      border:2px solid transparent;
-      border-top:2px solid var(--neon);
-      border-bottom:2px solid var(--gold);
-      animation:modernSpin 9s linear infinite;
-      filter:drop-shadow(0 0 10px var(--neon));
+      content:"";position:absolute;inset:-8px;border-radius:50%;
+      border:2px solid transparent;border-top:2px solid var(--neon);border-bottom:2px solid var(--gold);
+      animation:modernSpin 9s linear infinite;filter:drop-shadow(0 0 10px var(--neon));
     }
     .school-logo-wrap::after{
-      content:"";
-      position:absolute;
-      inset:-15px;
-      border-radius:50%;
-      border:1.5px dashed rgba(0,224,198,0.35);
-      animation:modernSpinRev 16s linear infinite;
+      content:"";position:absolute;inset:-15px;border-radius:50%;
+      border:1.5px dashed rgba(0,224,198,0.35);animation:modernSpinRev 16s linear infinite;
     }
-
     @keyframes modernSpin{0%{transform:rotate(0deg);}100%{transform:rotate(360deg);}}
     @keyframes modernSpinRev{0%{transform:rotate(360deg);}100%{transform:rotate(0deg);}}
-
     .school-logo-img{
-      width:88%;
-      height:88%;
-      object-fit:contain;
-      border-radius:50%;
+      width:88%;height:88%;object-fit:contain;border-radius:50%;
       background: radial-gradient(circle at 40% 30%, rgba(255,255,255,0.22), rgba(0,224,198,0.14) 40%, rgba(8,30,52,0.92) 85%);
       border: 2px solid rgba(255,255,255,0.5);
       box-shadow: 0 0 35px rgba(0,224,198,0.4), 0 12px 30px rgba(0,0,0,0.6), inset 0 0 25px rgba(201,162,39,0.35);
-      backdrop-filter:blur(18px);
-      -webkit-backdrop-filter:blur(18px);
-      padding:clamp(8px, 2vw, 14px);
-      position:relative;
-      z-index:2;
+      backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+      padding:clamp(8px, 2vw, 14px);position:relative;z-index:2;
       transition:transform .4s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
-    .school-logo-wrap:hover .school-logo-img{
-      transform:scale(1.06);
-      border-color:var(--neon);
-    }
-
+    .school-logo-wrap:hover .school-logo-img{transform:scale(1.06);border-color:var(--neon);}
     .header-logo-wrap{
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      margin:0 auto 10px;
-      position:relative;
-      width:clamp(92px, 15vw, 122px);
-      height:clamp(92px, 15vw, 122px);
+      display:flex;justify-content:center;align-items:center;margin:0 auto 10px;position:relative;
+      width:clamp(92px, 15vw, 122px);height:clamp(92px, 15vw, 122px);
     }
     .header-logo-wrap::before{
-      content:"";
-      position:absolute;
-      inset:-6px;
-      border-radius:50%;
-      border:1.8px solid transparent;
-      border-top:1.8px solid var(--neon);
-      border-bottom:1.8px solid var(--gold);
-      animation:modernSpin 11s linear infinite;
-      filter:drop-shadow(0 0 8px var(--neon));
+      content:"";position:absolute;inset:-6px;border-radius:50%;
+      border:1.8px solid transparent;border-top:1.8px solid var(--neon);border-bottom:1.8px solid var(--gold);
+      animation:modernSpin 11s linear infinite;filter:drop-shadow(0 0 8px var(--neon));
     }
     .header-logo-img{
-      width:88%;
-      height:88%;
-      object-fit:contain;
-      border-radius:50%;
+      width:88%;height:88%;object-fit:contain;border-radius:50%;
       background: radial-gradient(circle at 40% 30%, rgba(255,255,255,0.18), rgba(0,224,198,0.12) 45%, rgba(7,27,48,0.9) 90%);
       border:2px solid rgba(255,255,255,0.45);
       box-shadow: 0 0 28px rgba(0,224,198,0.3), 0 10px 24px rgba(0,0,0,0.5), inset 0 0 20px rgba(201,162,39,0.3);
-      backdrop-filter:blur(18px);
-      -webkit-backdrop-filter:blur(18px);
-      padding:clamp(6px, 1.5vw, 10px);
-      position:relative;
-      z-index:2;
-      transition:transform .3s ease;
+      backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+      padding:clamp(6px, 1.5vw, 10px);position:relative;z-index:2;transition:transform .3s ease;
     }
-    .header-logo-wrap:hover .header-logo-img{
-      transform:scale(1.06);
-      border-color:var(--neon);
-    }
-
-    /* كبسولة تعريفية لاسم المدرسة أسفل الشعار */
+    .header-logo-wrap:hover .header-logo-img{transform:scale(1.06);border-color:var(--neon);}
     .school-name-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
+      display: inline-flex;align-items: center;justify-content: center;gap: 6px;
       background: linear-gradient(135deg, rgba(11, 107, 58, 0.45), rgba(201, 162, 39, 0.22));
-      border: 1px solid rgba(201, 162, 39, 0.65);
-      border-radius: 20px;
-      padding: 5px 18px;
-      color: var(--gold-light);
-      font-size: clamp(0.85rem, 2vw, 1rem);
-      font-weight: 800;
-      letter-spacing: 0.3px;
-      margin-bottom: 12px;
+      border: 1px solid rgba(201, 162, 39, 0.65);border-radius: 20px;padding: 5px 18px;
+      color: var(--gold-light);font-size: clamp(0.85rem, 2vw, 1rem);font-weight: 800;
+      letter-spacing: 0.3px;margin-bottom: 12px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.3), inset 0 0 10px rgba(201,162,39,0.25);
     }
-
     .fallback-emblem {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius:50%;
+      display: inline-flex;align-items: center;justify-content: center;border-radius:50%;
       background: radial-gradient(circle at 35% 30%, rgba(255,255,255,0.18), rgba(11,107,58,0.4) 45%, rgba(6,22,38,0.95) 100%) !important;
       border: 2px solid rgba(0,224,198,0.6) !important;
     }
-
     .welcome-card-box {
       background:linear-gradient(145deg, rgba(255,255,255,0.08), rgba(10,38,66,0.5));
-      border:1px solid rgba(0,224,198,0.35);
-      border-radius:24px;
-      padding:clamp(18px, 4vw, 26px);
-      max-width:680px;
-      width:100%;
-      margin:0 auto 18px;
-      backdrop-filter:blur(16px);
-      -webkit-backdrop-filter:blur(16px);
+      border:1px solid rgba(0,224,198,0.35);border-radius:24px;padding:clamp(18px, 4vw, 26px);
+      max-width:680px;width:100%;margin:0 auto 18px;
+      backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
       box-shadow:0 15px 40px rgba(0,0,0,0.4), inset 0 1px 1px rgba(255,255,255,0.2);
     }
-
-    .welcome-clock{
-      display:flex;gap:12px;flex-wrap:wrap;justify-content:center;
-      margin-bottom:22px;
-      width:100%;
-      max-width:620px;
-    }
+    .welcome-clock{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:22px;width:100%;max-width:620px;}
     .welcome-clock span{
-      background:rgba(8, 30, 52, 0.65);
-      border:1px solid rgba(0,224,198,.35);
-      padding:9px 20px;border-radius:30px;
-      font-size:clamp(0.82rem, 2vw, 0.94rem);
-      color:var(--cream);
-      display:inline-flex;
-      align-items:center;
-      gap:8px;
-      backdrop-filter:blur(10px);
+      background:rgba(8, 30, 52, 0.65);border:1px solid rgba(0,224,198,.35);
+      padding:9px 20px;border-radius:30px;font-size:clamp(0.82rem, 2vw, 0.94rem);color:var(--cream);
+      display:inline-flex;align-items:center;gap:8px;backdrop-filter:blur(10px);
       box-shadow:0 4px 15px rgba(0,0,0,0.25);
     }
     .welcome-clock span b{color:var(--neon);font-weight:700;}
-
     .enter-btn{
-      background:linear-gradient(135deg, #098848 0%, var(--neon) 100%);
-      color:#021914;
-      border:none;
+      background:linear-gradient(135deg, #098848 0%, var(--neon) 100%);color:#021914;border:none;
       padding:clamp(13px, 2.5vw, 17px) clamp(36px, 6vw, 60px);
-      font-size:clamp(1.05rem, 2.5vw, 1.25rem);
-      font-weight:900;
-      border-radius:50px;
-      cursor:pointer;
+      font-size:clamp(1.05rem, 2.5vw, 1.25rem);font-weight:900;border-radius:50px;cursor:pointer;
       box-shadow:0 0 35px rgba(0,224,198,.55), 0 8px 25px rgba(0,0,0,0.35);
-      transition:all .35s cubic-bezier(0.34, 1.56, 0.64, 1);
-      max-width:90%;
-      position:relative;
-      overflow:hidden;
+      transition:all .35s cubic-bezier(0.34, 1.56, 0.64, 1);max-width:90%;position:relative;overflow:hidden;
     }
     .enter-btn::after{
-      content:"";
-      position:absolute;
-      top:-50%;left:-50%;width:200%;height:200%;
+      content:"";position:absolute;top:-50%;left:-50%;width:200%;height:200%;
       background:linear-gradient(60deg, transparent, rgba(255,255,255,0.4), transparent);
-      transform:rotate(30deg);
-      transition:0.6s;
-      opacity:0;
+      transform:rotate(30deg);transition:0.6s;opacity:0;
     }
-    .enter-btn:hover::after{
-      opacity:1;
-      transform:rotate(30deg) translate(20%, 20%);
-    }
-    .enter-btn:hover{
-      transform:translateY(-3px) scale(1.03);
-      box-shadow:0 0 50px rgba(0,224,198,.8), 0 14px 30px rgba(0,0,0,0.45);
-    }
+    .enter-btn:hover::after{opacity:1;transform:rotate(30deg) translate(20%, 20%);}
+    .enter-btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 0 50px rgba(0,224,198,.8), 0 14px 30px rgba(0,0,0,0.45);}
+    .hint{font-size:clamp(0.75rem, 1.8vw, 0.85rem);color:#859bb3;margin-top:14px;}
 
-    .hint{
-      font-size:clamp(0.75rem, 1.8vw, 0.85rem);
-      color:#859bb3;
-      margin-top:14px;
-    }
-
-    /* 2) المنصة الرئيسية */
-    #main{
-      display:none;
-      opacity:0;
-      transition:opacity .6s ease;
-      width:100%;
-      min-height:100vh;
-      flex-direction:column;
-    }
-    #main.show{
-      display:flex;
-      opacity:1;
-    }
-
-    header{
-      text-align:center;
-      padding:clamp(25px, 5vw, 42px) 16px 16px;
-      position:relative;
-      overflow:hidden;
-    }
+    #main{display:none;opacity:0;transition:opacity .6s ease;width:100%;min-height:100vh;flex-direction:column;}
+    #main.show{display:flex;opacity:1;}
+    header{text-align:center;padding:clamp(25px, 5vw, 42px) 16px 16px;position:relative;overflow:hidden;}
     .header-bg-art {
-      position:absolute;
-      inset:0;
+      position:absolute;inset:0;
       background-image:url("https://moeom-my.sharepoint.com/personal/mohamed7732_moe_om/_layouts/15/download.aspx?share=cQpUcxdbStSvQoe3cB59CV%2DGEgUD%2DYcc8phjF%2D8cqgxdjVYdHg");
-      background-size:cover;
-      background-position:center;
-      opacity:0.28;
-      filter:brightness(1.05) contrast(1.1);
-      mix-blend-mode:luminosity;
-      pointer-events:none;
-      z-index:0;
+      background-size:cover;background-position:center;opacity:0.28;filter:brightness(1.05) contrast(1.1);
+      mix-blend-mode:luminosity;pointer-events:none;z-index:0;
       mask-image:radial-gradient(ellipse at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 92%);
       -webkit-mask-image:radial-gradient(ellipse at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 92%);
     }
-    .header-content {
-      position:relative;
-      z-index:1;
-    }
+    .header-content {position:relative;z-index:1;}
     h1{
-      font-size:clamp(1.55rem, 4vw, 2.6rem);
-      font-weight:900;
+      font-size:clamp(1.55rem, 4vw, 2.6rem);font-weight:900;
       background:linear-gradient(90deg, #ffdf79, var(--neon), #ffffff, var(--gold));
-      background-size:250% auto;
-      -webkit-background-clip:text;background-clip:text;
-      -webkit-text-fill-color:transparent;
-      animation:shine 5s ease-in-out infinite alternate;
-      line-height:1.3;
+      background-size:250% auto;-webkit-background-clip:text;background-clip:text;
+      -webkit-text-fill-color:transparent;animation:shine 5s ease-in-out infinite alternate;line-height:1.3;
     }
-    header p{
-      color:#c2d6e7;
-      margin-top:6px;
-      font-size:clamp(0.85rem, 2vw, 1.05rem);
-      text-shadow:0 2px 8px rgba(0,0,0,0.6);
-    }
-
-    /* شريط الإعلانات والتنبيهات فائق الانسيابية */
-    .ticker-wrap {
-      max-width: 1240px;
-      width: 100%;
-      margin: 12px auto;
-      padding: 0 16px;
-    }
+    header p{color:#c2d6e7;margin-top:6px;font-size:clamp(0.85rem, 2vw, 1.05rem);text-shadow:0 2px 8px rgba(0,0,0,0.6);}
+    .ticker-wrap {max-width: 1240px;width: 100%;margin: 12px auto;padding: 0 16px;}
     .ticker-box {
-      display: flex;
-      align-items: center;
+      display: flex;align-items: center;
       background: linear-gradient(135deg, rgba(11, 107, 58, 0.38), rgba(9, 32, 56, 0.85));
-      border: 1px solid rgba(201, 162, 39, 0.55);
-      border-radius: 40px;
-      overflow: hidden;
+      border: 1px solid rgba(201, 162, 39, 0.55);border-radius: 40px;overflow: hidden;
       box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35), inset 0 0 20px rgba(0, 224, 198, 0.1);
       backdrop-filter:blur(14px);
     }
     .ticker-badge {
-      background: linear-gradient(135deg, var(--gold), #ffe28a);
-      color: #03121f;
-      padding: 10px 20px;
-      font-weight: 900;
-      font-size: clamp(0.8rem, 2vw, 0.95rem);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      white-space: nowrap;
-      z-index: 2;
-      flex-shrink:0;
-      box-shadow: 2px 0 12px rgba(0,0,0,0.25);
+      background: linear-gradient(135deg, var(--gold), #ffe28a);color: #03121f;padding: 10px 20px;
+      font-weight: 900;font-size: clamp(0.8rem, 2vw, 0.95rem);display: flex;align-items: center;gap: 8px;
+      white-space: nowrap;z-index: 2;flex-shrink:0;box-shadow: 2px 0 12px rgba(0,0,0,0.25);
     }
-    .ticker-track {
-      flex: 1;
-      overflow: hidden;
-      position: relative;
-      white-space: nowrap;
-      padding: 9px 14px;
-    }
+    .ticker-track {flex: 1;overflow: hidden;position: relative;white-space: nowrap;padding: 9px 14px;}
     .ticker-content {
-      display: inline-block;
-      white-space: nowrap;
-      padding-left: 0;
-      will-change: transform;
-      animation: tickerMove 72s linear infinite;
-      font-weight: 700;
-      font-size: clamp(0.85rem, 2vw, 0.96rem);
-      color: var(--cream);
+      display: inline-block;white-space: nowrap;padding-left: 0;will-change: transform;
+      animation: tickerMove 72s linear infinite;font-weight: 700;
+      font-size: clamp(0.85rem, 2vw, 0.96rem);color: var(--cream);
     }
-    .ticker-track:hover .ticker-content {
-      animation-play-state: paused;
-      cursor: default;
-    }
-    .ticker-content span {
-      display: inline-block;
-      margin-right: 0;
-    }
-    .ticker-content span b {
-      color: var(--gold-light);
-      font-weight: 900;
-    }
-    .ticker-content span i {
-      color: var(--neon);
-      font-style: normal;
-      font-weight: 800;
-    }
+    .ticker-track:hover .ticker-content {animation-play-state: paused;cursor: default;}
+    .ticker-content span {display: inline-block;margin-right: 0;}
+    .ticker-content span b {color: var(--gold-light);font-weight: 900;}
+    .ticker-content span i {color: var(--neon);font-style: normal;font-weight: 800;}
     @keyframes tickerMove {
       0% { transform: translate3d(0, 0, 0); }
       45% { transform: translate3d(55%, 0, 0); }
       45.01% { transform: translate3d(-100%, 0, 0); }
       100% { transform: translate3d(0, 0, 0); }
     }
-
-    /* 3) شبكة الأيقونات التفاعلية بتصميم كبسولات زجاجية متطورة */
     .grid{
-      display:grid;
-      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
-      gap: 20px;
-      max-width: 1240px;
-      width: 100%;
-      margin: 22px auto 45px;
-      padding: 0 16px;
-      flex: 1;
+      display:grid;grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));gap: 20px;
+      max-width: 1240px;width: 100%;margin: 22px auto 45px;padding: 0 16px;flex: 1;
     }
     .card{
-      background: var(--dark-card);
-      border: 1px solid rgba(0,224,198,.22);
-      border-radius: 24px;
-      padding: 26px 18px;
-      text-align: center;
-      cursor: pointer;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      transition: all .4s cubic-bezier(0.165, 0.84, 0.44, 1);
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
+      background: var(--dark-card);border: 1px solid rgba(0,224,198,.22);border-radius: 24px;
+      padding: 26px 18px;text-align: center;cursor: pointer;
+      backdrop-filter: blur(14px);-webkit-backdrop-filter: blur(14px);
+      transition: all .4s cubic-bezier(0.165, 0.84, 0.44, 1);position: relative;overflow: hidden;
+      display: flex;flex-direction: column;align-items: center;justify-content: center;
       box-shadow: 0 10px 25px rgba(0,0,0,0.3), inset 0 1px 1px rgba(255,255,255,0.12);
     }
     .card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
+      content: "";position: absolute;inset: 0;
       background: radial-gradient(circle at 50% 0%, rgba(0,224,198,0.18), transparent 70%);
-      opacity: 0;
-      transition: opacity .4s ease;
-      pointer-events: none;
+      opacity: 0;transition: opacity .4s ease;pointer-events: none;
     }
     .card:hover{
-      transform: translateY(-8px) scale(1.015);
-      border-color: var(--neon);
+      transform: translateY(-8px) scale(1.015);border-color: var(--neon);
       box-shadow: 0 18px 40px rgba(0,224,198,.3), 0 0 20px rgba(0,224,198,0.15), inset 0 1px 2px rgba(255,255,255,0.25);
       background: rgba(16, 46, 78, 0.7);
     }
-    .card:hover::before {
-      opacity: 1;
-    }
+    .card:hover::before {opacity: 1;}
     .icon-wrap{
-      width: 68px;
-      height: 68px;
-      border-radius: 20px;
+      width: 68px;height: 68px;border-radius: 20px;
       background: radial-gradient(circle at 35% 25%, rgba(255,255,255,0.22), rgba(0,224,198,0.12) 55%, rgba(6,25,44,0.92));
-      border: 1.5px solid rgba(0,224,198,0.4);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 16px;
-      position: relative;
+      border: 1.5px solid rgba(0,224,198,0.4);display: flex;align-items: center;justify-content: center;
+      margin-bottom: 16px;position: relative;
       box-shadow: 0 8px 20px rgba(0,0,0,0.4), inset 0 0 14px rgba(0,224,198,0.25);
       transition: all .45s cubic-bezier(0.34, 1.56, 0.64, 1);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);-webkit-backdrop-filter: blur(12px);
     }
     .icon-wrap::after{
-      content: "";
-      position: absolute;
-      inset: -4px;
-      border-radius: 24px;
-      border: 1.5px solid transparent;
-      border-top-color: var(--neon);
-      border-bottom-color: var(--gold);
-      opacity: 0.6;
-      transition: all .4s ease;
-      filter: drop-shadow(0 0 6px var(--neon));
+      content: "";position: absolute;inset: -4px;border-radius: 24px;border: 1.5px solid transparent;
+      border-top-color: var(--neon);border-bottom-color: var(--gold);opacity: 0.6;
+      transition: all .4s ease;filter: drop-shadow(0 0 6px var(--neon));
     }
     .card:hover .icon-wrap{
-      transform: translateY(-4px) scale(1.12) rotate(3deg);
-      border-color: var(--neon);
+      transform: translateY(-4px) scale(1.12) rotate(3deg);border-color: var(--neon);
       box-shadow: 0 12px 30px rgba(0,224,198,0.55), inset 0 0 20px rgba(201,162,39,0.4);
       background: radial-gradient(circle at 35% 25%, rgba(255,255,255,0.3), rgba(0,224,198,0.2) 60%, rgba(7,35,62,0.95));
     }
-    .card:hover .icon-wrap::after{
-      opacity: 1;
-      transform: rotate(180deg);
-      inset: -6px;
-    }
+    .card:hover .icon-wrap::after{opacity: 1;transform: rotate(180deg);inset: -6px;}
     .icon-svg{
-      width: 36px;
-      height: 36px;
-      display: block;
-      transition: transform .35s ease, filter .35s ease;
-      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.35));
+      width: 36px;height: 36px;display: block;
+      transition: transform .35s ease, filter .35s ease;filter: drop-shadow(0 2px 6px rgba(0,0,0,0.35));
     }
-    .card:hover .icon-svg{
-      transform: scale(1.08);
-      filter: drop-shadow(0 0 8px var(--neon));
-    }
-    .card h3{
-      font-size: clamp(1.05rem, 2vw, 1.22rem);
-      color: var(--cream);
-      font-weight: 700;
-      line-height: 1.35;
-      transition: color .3s ease;
-    }
-    .card:hover h3{
-      color: #ffffff;
-      text-shadow: 0 0 12px rgba(0,224,198,0.4);
-    }
-    .card small{
-      color: #92a7bd;
-      font-size: clamp(0.78rem, 1.8vw, 0.86rem);
-      display: block;
-      margin-top: 6px;
-      transition: color .3s ease;
-    }
-    .card:hover small{
-      color: #b8cde0;
-    }
+    .card:hover .icon-svg{transform: scale(1.08);filter: drop-shadow(0 0 8px var(--neon));}
+    .card h3{font-size: clamp(1.05rem, 2vw, 1.22rem);color: var(--cream);font-weight: 700;line-height: 1.35;transition: color .3s ease;}
+    .card:hover h3{color: #ffffff;text-shadow: 0 0 12px rgba(0,224,198,0.4);}
+    .card small{color: #92a7bd;font-size: clamp(0.78rem, 1.8vw, 0.86rem);display: block;margin-top: 6px;transition: color .3s ease;}
+    .card:hover small{color: #b8cde0;}
 
-    /* 4) النافذة المنبثقة */
     .modal-overlay{
-      position:fixed;inset:0;
-      background:rgba(4,12,20,.88);
-      backdrop-filter:blur(10px);
-      -webkit-backdrop-filter:blur(10px);
-      display:none;align-items:center;justify-content:center;
-      z-index:2000;
-      padding:16px;
+      position:fixed;inset:0;background:rgba(4,12,20,.88);
+      backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+      display:none;align-items:center;justify-content:center;z-index:2000;padding:16px;
     }
     .modal-overlay.active{display:flex;}
     .modal{
-      background:linear-gradient(150deg,#0e3152,#081b2d);
-      border:1.5px solid rgba(0,224,198,0.6);
-      border-radius:26px;
-      max-width:720px;
-      width:100%;
-      max-height:88vh;
-      overflow-y:auto;
+      background:linear-gradient(150deg,#0e3152,#081b2d);border:1.5px solid rgba(0,224,198,0.6);
+      border-radius:26px;max-width:720px;width:100%;max-height:88vh;overflow-y:auto;
       padding:clamp(22px, 4vw, 34px);
       box-shadow:0 30px 80px rgba(0,224,198,.35), 0 10px 40px rgba(0,0,0,0.6), inset 0 1px 1px rgba(255,255,255,0.25);
-      position:relative;
-      transition: max-width 0.3s ease;
+      position:relative;transition: max-width 0.3s ease;
     }
-    .modal.wide-modal {
-      max-width: 980px;
-    }
+    .modal.wide-modal {max-width: 980px;}
     .modal h2{
-      color:var(--gold-light);
-      font-size:clamp(1.3rem, 3vw, 1.65rem);
-      margin-bottom:18px;
-      display:flex;
-      align-items:center;
-      gap:12px;
-      padding-left:38px;
-      line-height:1.3;
+      color:var(--gold-light);font-size:clamp(1.3rem, 3vw, 1.65rem);margin-bottom:18px;
+      display:flex;align-items:center;gap:12px;padding-left:38px;line-height:1.3;
     }
-    .modal p, .modal li{
-      line-height:1.9;
-      color:#d9e6f2;
-      margin-bottom:9px;
-      font-size:clamp(0.92rem, 2vw, 1.02rem);
-    }
+    .modal p, .modal li{line-height:1.9;color:#d9e6f2;margin-bottom:9px;font-size:clamp(0.92rem, 2vw, 1.02rem);}
     .modal ul{padding-right:22px}
     .close-btn{
-      position:absolute;top:18px;left:18px;
-      background:rgba(0,224,198,0.1);border:1px solid var(--neon);
-      color:var(--neon);width:38px;height:38px;border-radius:50%;
-      font-size:1.25rem;cursor:pointer;transition:.3s;
-      display:flex;align-items:center;justify-content:center;
-      flex-shrink:0;
-      box-shadow:0 2px 10px rgba(0,0,0,0.3);
+      position:absolute;top:18px;left:18px;background:rgba(0,224,198,0.1);border:1px solid var(--neon);
+      color:var(--neon);width:38px;height:38px;border-radius:50%;font-size:1.25rem;cursor:pointer;transition:.3s;
+      display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 10px rgba(0,0,0,0.3);
     }
-    .close-btn:hover{
-      background:var(--neon);
-      color:var(--dark);
-      transform:rotate(90deg);
-      box-shadow:0 0 18px var(--neon);
-    }
-
+    .close-btn:hover{background:var(--neon);color:var(--dark);transform:rotate(90deg);box-shadow:0 0 18px var(--neon);}
     .btn-link{
-      display:inline-flex;align-items:center;gap:8px;
-      background:linear-gradient(135deg,var(--green),var(--neon));
-      color:#001a14;padding:10px 20px;border-radius:28px;
-      text-decoration:none;font-weight:800;margin-top:10px;
-      font-size:clamp(0.85rem, 2vw, 0.95rem);
-      transition:all .3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--green),var(--neon));
+      color:#001a14;padding:10px 20px;border-radius:28px;text-decoration:none;font-weight:800;margin-top:10px;
+      font-size:clamp(0.85rem, 2vw, 0.95rem);transition:all .3s cubic-bezier(0.34, 1.56, 0.64, 1);
       box-shadow:0 4px 15px rgba(0,224,198,0.3);
     }
-    .btn-link:hover{
-      transform:translateY(-2px) scale(1.04);
-      box-shadow:0 6px 25px rgba(0,224,198,0.55);
-    }
-
-    /* تخطيط الجدول المدرسي المتجاور (الجدول يميناً والتوقيت يساراً ثابتاً) */
-    .schedule-split-layout {
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 20px;
-      align-items: start;
-      margin-top: 8px;
-    }
+    .btn-link:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 6px 25px rgba(0,224,198,0.55);}
+    .schedule-split-layout {display: grid;grid-template-columns: 1fr 1.15fr;gap: 20px;align-items: start;margin-top: 8px;}
     .schedule-right-pane {
       background: linear-gradient(145deg, rgba(11,107,58,0.35), rgba(0,224,198,0.12));
-      border: 1px solid var(--neon);
-      border-radius: 18px;
-      padding: 24px 18px;
-      text-align: center;
-      position: sticky;
-      top: 0;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      border: 1px solid var(--neon);border-radius: 18px;padding: 24px 18px;text-align: center;
+      position: sticky;top: 0;box-shadow: 0 10px 25px rgba(0,0,0,0.3);
     }
     .schedule-left-pane {
-      background: rgba(8, 28, 48, 0.65);
-      border: 1px solid rgba(201,162,39,0.45);
-      border-radius: 18px;
-      padding: 18px;
-      position: sticky;
-      top: 0;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      background: rgba(8, 28, 48, 0.65);border: 1px solid rgba(201,162,39,0.45);border-radius: 18px;
+      padding: 18px;position: sticky;top: 0;box-shadow: 0 10px 25px rgba(0,0,0,0.3);
     }
-    .timing-list {
-      list-style: none !important;
-      padding: 0 !important;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
+    .timing-list {list-style: none !important;padding: 0 !important;margin: 0;display: flex;flex-direction: column;gap: 7px;}
     .timing-list li {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: rgba(14, 45, 76, 0.7);
-      border: 1px solid rgba(0, 224, 198, 0.22);
-      padding: 7px 14px;
-      border-radius: 10px;
-      margin-bottom: 0 !important;
-      font-size: 0.92rem;
-      line-height: 1.5;
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      display: flex;justify-content: space-between;align-items: center;background: rgba(14, 45, 76, 0.7);
+      border: 1px solid rgba(0, 224, 198, 0.22);padding: 7px 14px;border-radius: 10px;margin-bottom: 0 !important;
+      font-size: 0.92rem;line-height: 1.5;transition: transform 0.2s ease, border-color 0.2s ease;
     }
-    .timing-list li:hover {
-      border-color: var(--neon);
-      transform: translateX(-3px);
-    }
-    .timing-list li.break-item {
-      background: rgba(201, 162, 39, 0.2);
-      border-color: rgba(201, 162, 39, 0.6);
-    }
-    .timing-list li strong {
-      color: var(--gold-light);
-    }
-    .timing-list li span {
-      color: var(--neon);
-      font-weight: 700;
-      direction: ltr;
-    }
-
-    /* شبكة بطاقات المبادرات التفاعلية داخل النافذة المنبثقة */
-    .initiatives-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
-      gap:14px;
-      margin-top:16px;
-    }
+    .timing-list li:hover {border-color: var(--neon);transform: translateX(-3px);}
+    .timing-list li.break-item {background: rgba(201, 162, 39, 0.2);border-color: rgba(201, 162, 39, 0.6);}
+    .timing-list li strong {color: var(--gold-light);}
+    .timing-list li span {color: var(--neon);font-weight: 700;direction: ltr;}
+    .initiatives-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:14px;margin-top:16px;}
     .initiative-item{
-      display:flex;
-      flex-direction:column;
-      justify-content:space-between;
+      display:flex;flex-direction:column;justify-content:space-between;
       background:linear-gradient(145deg, rgba(16, 46, 78, 0.72), rgba(8, 26, 46, 0.88));
-      border:1px solid rgba(0,224,198,0.32);
-      border-radius:18px;
-      padding:16px;
-      text-decoration:none;
-      color:var(--cream);
+      border:1px solid rgba(0,224,198,0.32);border-radius:18px;padding:16px;text-decoration:none;color:var(--cream);
       transition:all .35s cubic-bezier(0.34, 1.56, 0.64, 1);
       box-shadow:0 8px 20px rgba(0,0,0,0.32), inset 0 1px 1px rgba(255,255,255,0.14);
-      position:relative;
-      overflow:hidden;
+      position:relative;overflow:hidden;
     }
     .initiative-item:hover{
-      transform:translateY(-5px) scale(1.015);
-      border-color:var(--neon);
+      transform:translateY(-5px) scale(1.015);border-color:var(--neon);
       box-shadow:0 14px 30px rgba(0,224,198,0.32), 0 0 16px rgba(201,162,39,0.2);
       background:linear-gradient(145deg, rgba(20, 58, 96, 0.85), rgba(11, 36, 62, 0.95));
     }
-    .initiative-top{
-      display:flex;
-      align-items:flex-start;
-      gap:12px;
-      margin-bottom:12px;
-    }
+    .initiative-top{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px;}
     .initiative-icon{
-      width:46px;
-      height:46px;
-      border-radius:14px;
+      width:46px;height:46px;border-radius:14px;
       background:radial-gradient(circle at 35% 25%, rgba(255,255,255,0.2), rgba(0,224,198,0.16) 55%, rgba(6,25,44,0.92));
-      border:1.5px solid rgba(201,162,39,0.55);
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      font-size:1.45rem;
-      flex-shrink:0;
-      box-shadow:0 4px 12px rgba(0,0,0,0.35), inset 0 0 10px rgba(0,224,198,0.2);
+      border:1.5px solid rgba(201,162,39,0.55);display:flex;align-items:center;justify-content:center;
+      font-size:1.45rem;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,0.35), inset 0 0 10px rgba(0,224,198,0.2);
       transition:transform .35s ease, border-color .35s ease;
     }
-    .initiative-item:hover .initiative-icon{
-      transform:scale(1.1) rotate(-4deg);
-      border-color:var(--neon);
-    }
-    .initiative-title{
-      font-size:0.95rem;
-      font-weight:700;
-      line-height:1.55;
-      color:#f2f7fc;
-    }
+    .initiative-item:hover .initiative-icon{transform:scale(1.1) rotate(-4deg);border-color:var(--neon);}
+    .initiative-title{font-size:0.95rem;font-weight:700;line-height:1.55;color:#f2f7fc;}
     .initiative-footer{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      padding-top:10px;
-      border-top:1px solid rgba(0,224,198,0.18);
-      font-size:0.8rem;
-      font-weight:700;
-      color:var(--neon);
+      display:flex;align-items:center;justify-content:space-between;padding-top:10px;
+      border-top:1px solid rgba(0,224,198,0.18);font-size:0.8rem;font-weight:700;color:var(--neon);
     }
-    .initiative-item:hover .initiative-footer{
-      color:var(--gold-light);
-    }
-
-    /* 5) التذييل */
+    .initiative-item:hover .initiative-footer{color:var(--gold-light);}
     footer{
-      text-align:center;
-      padding:26px 16px;
-      color:#859bb0;
-      border-top:1px solid rgba(0,224,198,.15);
-      margin-top:auto;
-      font-size:clamp(0.8rem, 1.8vw, 0.9rem);
-      background:rgba(4, 15, 26, 0.4);
-      backdrop-filter:blur(8px);
+      text-align:center;padding:26px 16px;color:#859bb0;border-top:1px solid rgba(0,224,198,.15);
+      margin-top:auto;font-size:clamp(0.8rem, 1.8vw, 0.9rem);background:rgba(4, 15, 26, 0.4);backdrop-filter:blur(8px);
     }
     footer strong{color:var(--gold-light)}
-
-    /* التجاوب مع أحجام الشاشات */
+    .exam-back{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);color:var(--cream);padding:7px 16px;border-radius:30px;cursor:pointer;font-weight:700;font-size:.85rem;transition:.25s;}
+    .exam-back:hover{border-color:var(--neon);color:var(--neon);transform:translateX(3px);}
+    .modal.exam-fit{max-width:1120px;max-height:97vh;padding:14px 20px 16px;}
+    .modal.exam-fit h2{margin-bottom:8px;font-size:1.05rem;padding-left:44px;}
+    .modal.exam-fit .close-btn{top:10px;left:12px;width:34px;height:34px;}
+    .x-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;margin-bottom:10px;border-radius:16px;background:linear-gradient(120deg,#0b6b3a 0%,#0a4a52 55%,#0b2a4a 100%);border:1px solid rgba(255,255,255,.14);box-shadow:0 8px 22px rgba(0,0,0,.35), inset 0 1px 1px rgba(255,255,255,.2);}
+    .x-bar-l{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+    .x-ico{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2);}
+    .x-title{font-size:1.3rem;font-weight:900;color:#fff;line-height:1.2;}
+    .x-sub{font-size:.8rem;color:#cfe3ee;margin-top:2px;}
+    .x-chip{display:inline-flex;align-items:center;gap:6px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.18);padding:4px 12px;border-radius:30px;font-size:.78rem;font-weight:700;color:var(--gold-light);}
+    .x-bar-r{display:flex;align-items:center;gap:10px;}
+    .x-clock{background:rgba(2,12,22,.55);border:1px solid rgba(0,224,198,.45);border-radius:14px;padding:4px 16px;text-align:center;}
+    .x-clock small{display:block;font-size:.66rem;color:#9fb6c9;}
+    .x-clock b{font-size:1.25rem;font-weight:900;color:var(--neon);direction:ltr;display:inline-block;letter-spacing:2px;font-variant-numeric:tabular-nums;text-shadow:0 0 12px rgba(0,224,198,.55);}
+    .x-grid{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:10px;margin-bottom:10px;}
+    .x-grid2{display:grid;grid-template-columns:1.6fr 1fr;gap:10px;}
+    .x-sec{background:linear-gradient(150deg,rgba(18,52,86,.72),rgba(6,22,38,.94));border:1px solid rgba(0,224,198,.22);border-radius:18px;padding:12px 14px;box-shadow:0 10px 26px rgba(0,0,0,.35), inset 0 1px 1px rgba(255,255,255,.1);transition:border-color .4s, box-shadow .4s;display:flex;flex-direction:column;min-width:0;}
+    .x-sec.is-live{border-color:var(--neon);box-shadow:0 10px 30px rgba(0,224,198,.28), inset 0 1px 1px rgba(255,255,255,.14);}
+    .x-sec-h{display:flex;align-items:center;gap:8px;font-size:.84rem;font-weight:800;color:var(--gold-light);padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid rgba(255,255,255,.1);}
+    .x-sec-h i{font-style:normal;width:22px;height:22px;border-radius:7px;display:inline-flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:900;color:#021914;background:linear-gradient(135deg,var(--gold-light),var(--neon));}
+    .x-sec-h span{margin-right:auto;font-size:.7rem;color:#92a7bd;font-weight:700;}
+    .x-ring-box{align-items:center;justify-content:center;}
+    .x-ring{position:relative;width:min(190px,100%);aspect-ratio:1;margin:0 auto;}
+    .x-ring svg{width:100%;height:100%;transform:rotate(-90deg);}
+    .x-ring .trk{fill:none;stroke:rgba(255,255,255,.08);stroke-width:12;}
+    .x-ring .prg{fill:none;stroke:url(#exGrad);stroke-width:12;stroke-linecap:round;transition:stroke-dashoffset .9s linear;filter:drop-shadow(0 0 8px rgba(0,224,198,.7));}
+    .x-ring .tick{fill:none;stroke:rgba(255,255,255,.18);stroke-width:2;stroke-dasharray:1 8.7;}
+    .x-ring-c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:13%;}
+    .x-ring-l{font-size:.72rem;color:#9fb6c9;font-weight:700;margin-bottom:2px;}
+    .x-ring-t{font-size:1.65rem;font-weight:900;color:#fff;direction:ltr;font-variant-numeric:tabular-nums;letter-spacing:1px;line-height:1.1;text-shadow:0 0 16px rgba(0,224,198,.45);}
+    .x-ring-d{font-size:.78rem;color:var(--gold-light);font-weight:800;margin-top:2px;min-height:1em;}
+    .x-ring-p{font-size:.74rem;font-weight:800;color:var(--neon);min-height:1em;}
+    .exam-status{display:inline-flex;align-items:center;gap:7px;padding:4px 14px;border-radius:30px;font-weight:800;font-size:.8rem;white-space:nowrap;margin-top:8px;}
+    .exam-status.wait{background:rgba(201,162,39,.2);border:1px solid var(--gold);color:var(--gold-light);}
+    .exam-status.live{background:rgba(0,224,198,.16);border:1px solid var(--neon);color:var(--neon);}
+    .exam-status.done{background:rgba(133,155,179,.16);border:1px solid #859bb3;color:#c2d6e7;}
+    .exam-status .dot{width:8px;height:8px;border-radius:50%;background:currentColor;}
+    .exam-status.live .dot{animation:pulseDot 1.2s ease-in-out infinite;box-shadow:0 0 8px currentColor;}
+    @keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.45}}
+    .x-cd-stack{display:flex;flex-direction:column;gap:10px;flex:1;}
+    .cd-panel{flex:1;border-radius:14px;padding:9px 10px;background:rgba(5,18,32,.55);border:1px solid rgba(255,255,255,.08);opacity:.5;transition:all .45s;display:flex;flex-direction:column;justify-content:center;}
+    .cd-panel.active{opacity:1;border-color:var(--neon);background:linear-gradient(150deg,rgba(0,224,198,.14),rgba(5,18,32,.9));box-shadow:0 0 22px rgba(0,224,198,.2);}
+    .cd-title{font-size:.78rem;color:#b8cde0;margin-bottom:7px;font-weight:800;text-align:center;}
+    .cd-panel.active .cd-title{color:var(--gold-light);}
+    .cd-row{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;direction:rtl;}
+    .cd-box{position:relative;background:linear-gradient(180deg,rgba(22,62,100,.95) 0%,rgba(22,62,100,.95) 49%,rgba(8,28,48,.98) 50%,rgba(4,16,28,.98) 100%);border:1px solid rgba(0,224,198,.28);border-radius:10px;padding:5px 2px 3px;text-align:center;overflow:hidden;}
+    .cd-box::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.55);}
+    .cd-box b{display:block;font-size:1.3rem;color:#fff;font-weight:900;direction:ltr;line-height:1.15;font-variant-numeric:tabular-nums;}
+    .cd-panel.active .cd-box b{color:var(--neon);text-shadow:0 0 12px rgba(0,224,198,.65);}
+    .cd-box small{font-size:.64rem;color:#92a7bd;font-weight:700;}
+    .ex-tl{display:flex;flex-direction:column;}
+    .ex-step{position:relative;display:flex;align-items:center;gap:12px;padding:6px 0;}
+    .ex-step:not(:last-child)::after{content:"";position:absolute;right:14px;top:calc(50% + 14px);height:calc(100% - 8px);width:2px;background:rgba(255,255,255,.14);}
+    .ex-step.done:not(:last-child)::after{background:linear-gradient(var(--neon),var(--green));}
+    .ex-dot{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:.8rem;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.2);z-index:1;transition:.4s;}
+    .ex-step.done .ex-dot{background:linear-gradient(135deg,var(--green),var(--neon));border-color:var(--neon);color:#021914;font-weight:900;}
+    .ex-step.active .ex-dot{border-color:var(--gold-light);background:rgba(201,162,39,.25);animation:pulseRing 1.8s ease-in-out infinite;}
+    @keyframes pulseRing{0%,100%{box-shadow:0 0 0 3px rgba(201,162,39,.15), 0 0 12px rgba(201,162,39,.4)}50%{box-shadow:0 0 0 7px rgba(201,162,39,.05), 0 0 20px rgba(201,162,39,.6)}}
+    .ex-step-info{flex:1;display:flex;align-items:center;justify-content:space-between;gap:8px;}
+    .ex-step-name{font-weight:700;font-size:.88rem;color:#e8f1f8;}
+    .ex-step.pending .ex-step-name{color:#92a7bd;}
+    .ex-step-time{font-weight:900;font-size:.85rem;color:var(--neon);direction:ltr;background:rgba(0,224,198,.1);border:1px solid rgba(0,224,198,.25);padding:1px 10px;border-radius:20px;}
+    .ex-step.pending .ex-step-time{color:#92a7bd;background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);}
+    .ex-dur-pill{display:flex;align-items:center;justify-content:space-between;margin-top:auto;background:rgba(201,162,39,.12);border:1px dashed rgba(201,162,39,.55);border-radius:12px;padding:7px 12px;font-size:.84rem;color:#e8d9a8;font-weight:700;}
+    .ex-dur-pill b{color:var(--gold-light);}
+    .ex-bar-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#b8cde0;margin-bottom:6px;font-weight:700;}
+    .ex-bar-meta b{color:var(--gold-light);}
+    .ex-bar{height:12px;border-radius:12px;background:rgba(2,12,22,.85);border:1px solid rgba(0,224,198,.22);overflow:hidden;}
+    .ex-bar-fill{height:100%;width:0%;border-radius:12px;background:linear-gradient(90deg,var(--green),var(--neon),var(--gold-light));background-size:200% 100%;box-shadow:0 0 12px rgba(0,224,198,.6);transition:width .9s linear;animation:barFlow 3s linear infinite;}
+    @keyframes barFlow{0%{background-position:0 0}100%{background-position:200% 0}}
+    .ex-note{margin-top:9px;font-size:.82rem;color:#cfe3ee;text-align:center;background:rgba(0,224,198,.07);border:1px solid rgba(0,224,198,.2);border-radius:10px;padding:6px;font-weight:700;}
+    .x-rules{list-style:none !important;padding:0 !important;margin:0;display:flex;flex-direction:column;gap:5px;}
+    .x-rules li{margin:0 !important;display:flex;align-items:center;gap:8px;font-size:.8rem !important;line-height:1.4 !important;color:#dce7f2 !important;background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.3);border-radius:10px;padding:5px 10px;}
+    @media(min-width:721px) and (max-height:700px){
+      .x-ring{width:min(160px,100%);}
+      .x-ring-t{font-size:1.35rem;}
+      .x-sub{display:none;}
+      .cd-box b{font-size:1.15rem;}
+    }
+    @media(max-width:900px){
+      .x-grid{grid-template-columns:1fr 1fr;}
+      .x-grid>.x-sec:last-child{grid-column:1 / -1;}
+    }
+    @media(max-width:720px){
+      .x-grid,.x-grid2{grid-template-columns:1fr;}
+      .x-bar-r{width:100%;justify-content:space-between;}
+    }
     @media(min-width: 1025px){
-      .grid{
-        grid-template-columns: repeat(4, 1fr);
-        gap: 24px;
-      }
-      .card{
-        padding: 32px 20px;
-      }
+      .grid{grid-template-columns: repeat(4, 1fr);gap: 24px;}
+      .card{padding: 32px 20px;}
     }
     @media(min-width: 651px) and (max-width: 1024px){
-      .grid{
-        grid-template-columns: repeat(3, 1fr);
-        gap: 18px;
-      }
+      .grid{grid-template-columns: repeat(3, 1fr);gap: 18px;}
     }
     @media(max-width: 768px){
-      .schedule-split-layout {
-        grid-template-columns: 1fr;
-      }
-      .schedule-right-pane,
-      .schedule-left-pane {
-        position: static;
-      }
+      .schedule-split-layout {grid-template-columns: 1fr;}
+      .schedule-right-pane, .schedule-left-pane {position: static;}
     }
     @media(max-width:650px){
-      .grid{
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-        padding: 0 12px;
-      }
-      .card{
-        padding: 20px 10px;
-        border-radius: 18px;
-      }
-      .icon-wrap{
-        width: 56px;
-        height: 56px;
-        border-radius: 16px;
-        margin-bottom: 12px;
-      }
-      .icon-svg{
-        width: 30px;
-        height: 30px;
-      }
-      .card small{
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-      }
-      .ticker-box {
-        flex-direction: row;
-        border-radius: 28px;
-      }
-      .ticker-badge {
-        padding: 8px 12px;
-      }
-      .welcome-clock {
-        gap: 8px;
-      }
-      .welcome-clock span {
-        padding: 7px 14px;
-        width: 100%;
-        justify-content: center;
-      }
+      .grid{grid-template-columns: repeat(2, 1fr);gap: 12px;padding: 0 12px;}
+      .card{padding: 20px 10px;border-radius: 18px;}
+      .icon-wrap{width: 56px;height: 56px;border-radius: 16px;margin-bottom: 12px;}
+      .icon-svg{width: 30px;height: 30px;}
+      .card small{display: -webkit-box;-webkit-line-clamp: 2;-webkit-box-orient: vertical;overflow: hidden;}
+      .ticker-box {flex-direction: row;border-radius: 28px;}
+      .ticker-badge {padding: 8px 12px;}
+      .welcome-clock {gap: 8px;}
+      .welcome-clock span {padding: 7px 14px;width: 100%;justify-content: center;}
     }
-    @media(max-width: 360px){
-      .grid{
-        grid-template-columns: 1fr;
-      }
-    }
+    @media(max-width: 360px){.grid{grid-template-columns: 1fr;}}
   </style>
 </head>
 <body>
 
-<!-- ================= 1) الواجهة الترحيبية ================= -->
 <div id="welcome">
   <div class="welcome-bg-art"></div>
   <div class="welcome-content-layer">
     <div class="school-logo-wrap" id="welcomeLogoWrap">
-      <img 
-        src="https://moeom-my.sharepoint.com/personal/mohamed7732_moe_om/_layouts/15/download.aspx?share=cQqT0CP48YCfTppsBpFS1huREgUDdECylT6tmPiE4euWpLhkhA" 
-        alt="الخنجر العماني - مدرسة عباد بن بشر" 
-        class="school-logo-img" 
+      <img
+        src="https://moeom-my.sharepoint.com/personal/mohamed7732_moe_om/_layouts/15/download.aspx?share=cQqT0CP48YCfTppsBpFS1huREgUDdECylT6tmPiE4euWpLhkhA"
+        alt="الخنجر العماني - مدرسة عباد بن بشر"
+        class="school-logo-img"
         crossorigin="anonymous"
-        onerror="handleLogoError(this, 'welcome')" 
+        onerror="handleLogoError(this, 'welcome')"
       />
     </div>
     <div class="school-name-badge">مدرسة عباد بن بشر ( 5 - 9 )</div>
     <div class="badge-tag">سلطنة عُمان | محافظة الظاهرة — ولاية عبري</div>
     <h1 class="welcome-title">أهلاً وسهلاً بكم في بوابتنا الرقمية</h1>
-    
-    <!-- رسالة ترحيبية رسمية من إدارة المدرسة -->
+
     <div class="welcome-card-box">
       <p style="font-size:clamp(1rem, 2.5vw, 1.15rem); font-weight:800; color:var(--gold); margin-bottom:8px;">
         ✨ رسالة ترحيبية من إدارة المدرسة ✨
@@ -895,20 +509,17 @@
   </div>
 </div>
 
-<!-- ================= 2) المنصة الرئيسية ================= -->
 <div id="main">
-
-  <!-- الترويسة الرئيسية -->
   <header>
     <div class="header-bg-art" id="headerBgOverlay"></div>
     <div class="header-content">
       <div class="header-logo-wrap" id="headerLogoWrap">
-        <img 
-          src="https://moeom-my.sharepoint.com/personal/mohamed7732_moe_om/_layouts/15/download.aspx?share=cQqT0CP48YCfTppsBpFS1huREgUDdECylT6tmPiE4euWpLhkhA" 
-          alt="الخنجر العماني - مدرسة عباد بن بشر" 
-          class="header-logo-img" 
+        <img
+          src="https://moeom-my.sharepoint.com/personal/mohamed7732_moe_om/_layouts/15/download.aspx?share=cQqT0CP48YCfTppsBpFS1huREgUDdECylT6tmPiE4euWpLhkhA"
+          alt="الخنجر العماني - مدرسة عباد بن بشر"
+          class="header-logo-img"
           crossorigin="anonymous"
-          onerror="handleLogoError(this, 'header')" 
+          onerror="handleLogoError(this, 'header')"
         />
       </div>
       <div class="school-name-badge">مدرسة عباد بن بشر ( 5 - 9 )</div>
@@ -917,7 +528,6 @@
     </div>
   </header>
 
-  <!-- شريط الإعلانات والتنبيهات المدرسية المتحرك -->
   <div class="ticker-wrap">
     <div class="ticker-box">
       <div class="ticker-badge">📢 إعلانات وتنبيهات</div>
@@ -929,17 +539,13 @@
     </div>
   </div>
 
-  <!-- شبكة الأيقونات التفاعلية -->
   <main class="grid" id="grid"></main>
 
-  <!-- التذييل -->
   <footer>
     <p>© مدرسة <strong>عباد بن بشر للتعليم الأساسي (٥-٩)</strong> — محافظة الظاهرة، ولاية عبري</p>
   </footer>
-
 </div>
 
-<!-- ================= 3) النافذة المنبثقة ================= -->
 <div class="modal-overlay" id="modal">
   <div class="modal">
     <button class="close-btn" onclick="closeModal()">✕</button>
@@ -948,9 +554,7 @@
   </div>
 </div>
 
-<!-- ================= 4) JavaScript ================= -->
 <script>
-/* معالجة وتحسين الشعار */
 function handleLogoError(imgElement, context) {
   const wrap = imgElement.parentElement;
   if (!wrap) return;
@@ -977,149 +581,85 @@ function handleLogoError(imgElement, context) {
   `;
 }
 
-/* مكتبة الأيقونات المتجهية SVG الاحترافية (Modern Duotone / Neo-Glass) */
 const svgIcons = {
   vision: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gVision" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#ffdf79"/>
-          <stop offset="100%" stop-color="#00E0C6"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gVision" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf79"/><stop offset="100%" stop-color="#00E0C6"/></linearGradient></defs>
       <circle cx="24" cy="24" r="19" stroke="url(#gVision)" stroke-width="2.5" stroke-dasharray="4 3" opacity="0.6"/>
       <circle cx="24" cy="24" r="13" fill="rgba(0,224,198,0.12)" stroke="url(#gVision)" stroke-width="2.2"/>
       <circle cx="24" cy="24" r="5" fill="#C9A227"/>
       <path d="M24 5V11M24 37V43M5 24H11M37 24H43" stroke="url(#gVision)" stroke-width="2.5" stroke-linecap="round"/>
       <path d="M34 14L37 11M14 34L11 37" stroke="#ffdf79" stroke-width="2" stroke-linecap="round"/>
     </svg>`,
-  
   info: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gInfo" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#00E0C6"/>
-          <stop offset="100%" stop-color="#0B6B3A"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gInfo" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00E0C6"/><stop offset="100%" stop-color="#0B6B3A"/></linearGradient></defs>
       <path d="M6 14C6 11.8 7.8 10 10 10H38C40.2 10 42 11.8 42 14V34C42 36.2 40.2 38 38 38H10C7.8 38 6 36.2 6 34V14Z" fill="rgba(11,107,58,0.2)" stroke="url(#gInfo)" stroke-width="2.5"/>
       <circle cx="24" cy="20" r="4.5" fill="#ffdf79"/>
       <path d="M16 32C16 28 19.5 26.5 24 26.5C28.5 26.5 32 28 32 32" stroke="#ffdf79" stroke-width="2.5" stroke-linecap="round"/>
       <path d="M35 18H37M35 24H37" stroke="url(#gInfo)" stroke-width="2.5" stroke-linecap="round"/>
     </svg>`,
-
   partnership: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gPart" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#ffdf79"/>
-          <stop offset="100%" stop-color="#00E0C6"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gPart" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf79"/><stop offset="100%" stop-color="#00E0C6"/></linearGradient></defs>
       <path d="M8 20L18 29L24 23L15 14L8 20Z" fill="rgba(201,162,39,0.25)" stroke="url(#gPart)" stroke-width="2.2" stroke-linejoin="round"/>
       <path d="M40 20L30 29L24 23L33 14L40 20Z" fill="rgba(0,224,198,0.2)" stroke="url(#gPart)" stroke-width="2.2" stroke-linejoin="round"/>
       <path d="M18 29L24 35L30 29" stroke="url(#gPart)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="24" cy="11" r="3.5" fill="#00E0C6"/>
       <path d="M21 41H27" stroke="#ffdf79" stroke-width="2.5" stroke-linecap="round"/>
     </svg>`,
-
   awards: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gTrophy" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#ffdf79"/>
-          <stop offset="100%" stop-color="#C9A227"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gTrophy" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf79"/><stop offset="100%" stop-color="#C9A227"/></linearGradient></defs>
       <path d="M14 9H34V20C34 26 29.5 30 24 30C18.5 30 14 26 14 20V9Z" fill="rgba(201,162,39,0.25)" stroke="url(#gTrophy)" stroke-width="2.5"/>
       <path d="M14 13H8C6.9 13 6 13.9 6 15C6 19 9 22 14 22V13Z" stroke="#00E0C6" stroke-width="2.2" stroke-linejoin="round"/>
       <path d="M34 13H40C41.1 13 42 13.9 42 15C42 19 39 22 34 22V13Z" stroke="#00E0C6" stroke-width="2.2" stroke-linejoin="round"/>
       <path d="M24 30V37M17 41H31" stroke="url(#gTrophy)" stroke-width="2.5" stroke-linecap="round"/>
       <polygon points="24,14 25.5,18 29.5,18.5 26.5,21 27.5,25 24,22.8 20.5,25 21.5,21 18.5,18.5 22.5,18" fill="url(#gTrophy)"/>
     </svg>`,
-
   exams: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gExam" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#00E0C6"/>
-          <stop offset="100%" stop-color="#ffdf79"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gExam" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00E0C6"/><stop offset="100%" stop-color="#ffdf79"/></linearGradient></defs>
       <path d="M10 8H32L38 14V40C38 41.1 37.1 42 36 42H10C8.9 42 8 41.1 8 40V10C8 8.9 8.9 8 10 8Z" fill="rgba(8,30,52,0.6)" stroke="url(#gExam)" stroke-width="2.5"/>
       <path d="M32 8V14H38" stroke="url(#gExam)" stroke-width="2.2"/>
       <path d="M15 22H27M15 28H31M15 34H23" stroke="#00E0C6" stroke-width="2.2" stroke-linecap="round"/>
       <circle cx="31" cy="34" r="2.5" fill="#ffdf79"/>
     </svg>`,
-
   schedule: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gSched" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#00E0C6"/>
-          <stop offset="100%" stop-color="#C9A227"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gSched" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00E0C6"/><stop offset="100%" stop-color="#C9A227"/></linearGradient></defs>
       <rect x="7" y="10" width="34" height="31" rx="6" fill="rgba(0,224,198,0.12)" stroke="url(#gSched)" stroke-width="2.5"/>
       <path d="M7 18H41" stroke="url(#gSched)" stroke-width="2"/>
       <path d="M15 6V11M33 6V11" stroke="#ffdf79" stroke-width="2.5" stroke-linecap="round"/>
-      <circle cx="16" cy="25" r="2" fill="#00E0C6"/>
-      <circle cx="24" cy="25" r="2" fill="#ffdf79"/>
-      <circle cx="32" cy="25" r="2" fill="#00E0C6"/>
-      <circle cx="16" cy="33" r="2" fill="#ffdf79"/>
-      <circle cx="24" cy="33" r="2" fill="#00E0C6"/>
-      <circle cx="32" cy="33" r="2" fill="#ffdf79"/>
+      <circle cx="16" cy="25" r="2" fill="#00E0C6"/><circle cx="24" cy="25" r="2" fill="#ffdf79"/><circle cx="32" cy="25" r="2" fill="#00E0C6"/>
+      <circle cx="16" cy="33" r="2" fill="#ffdf79"/><circle cx="24" cy="33" r="2" fill="#00E0C6"/><circle cx="32" cy="33" r="2" fill="#ffdf79"/>
     </svg>`,
-
   gallery: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gGal" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#ffdf79"/>
-          <stop offset="100%" stop-color="#00E0C6"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gGal" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf79"/><stop offset="100%" stop-color="#00E0C6"/></linearGradient></defs>
       <rect x="7" y="9" width="34" height="30" rx="5" fill="rgba(11,107,58,0.2)" stroke="url(#gGal)" stroke-width="2.5"/>
       <circle cx="16" cy="18" r="3.5" fill="#ffdf79"/>
       <path d="M8 34L18 24L28 33L33 28L40 34" stroke="url(#gGal)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>`,
-
   activities: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gAct" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#00E0C6"/>
-          <stop offset="100%" stop-color="#ffdf79"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gAct" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00E0C6"/><stop offset="100%" stop-color="#ffdf79"/></linearGradient></defs>
       <path d="M24 7L39 15L24 23L9 15L24 7Z" fill="rgba(0,224,198,0.22)" stroke="url(#gAct)" stroke-width="2.5" stroke-linejoin="round"/>
       <path d="M14 20.5V31C14 34.5 18.5 38 24 38C29.5 38 34 34.5 34 31V20.5" stroke="url(#gAct)" stroke-width="2.2"/>
       <path d="M39 15V27M41 27H37" stroke="#ffdf79" stroke-width="2.2" stroke-linecap="round"/>
     </svg>`,
-
   contact: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gCont" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#ffdf79"/>
-          <stop offset="100%" stop-color="#00E0C6"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gCont" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffdf79"/><stop offset="100%" stop-color="#00E0C6"/></linearGradient></defs>
       <rect x="13" y="6" width="22" height="36" rx="5" fill="rgba(8,30,52,0.7)" stroke="url(#gCont)" stroke-width="2.5"/>
       <line x1="21" y1="10" x2="27" y2="10" stroke="#00E0C6" stroke-width="2" stroke-linecap="round"/>
       <circle cx="24" cy="36" r="2.2" fill="#ffdf79"/>
       <path d="M6 18C4 23 4 27 6 32" stroke="url(#gCont)" stroke-width="2.2" stroke-linecap="round"/>
       <path d="M42 18C44 23 44 27 42 32" stroke="url(#gCont)" stroke-width="2.2" stroke-linecap="round"/>
     </svg>`,
-
   indicators: `
     <svg class="icon-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="gInd" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#00E0C6"/>
-          <stop offset="100%" stop-color="#C9A227"/>
-        </linearGradient>
-      </defs>
+      <defs><linearGradient id="gInd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00E0C6"/><stop offset="100%" stop-color="#C9A227"/></linearGradient></defs>
       <path d="M7 40H41" stroke="#ffdf79" stroke-width="2.5" stroke-linecap="round"/>
       <rect x="11" y="26" width="6" height="11" rx="2" fill="rgba(0,224,198,0.3)" stroke="url(#gInd)" stroke-width="2"/>
       <rect x="21" y="18" width="6" height="19" rx="2" fill="rgba(201,162,39,0.3)" stroke="url(#gInd)" stroke-width="2"/>
@@ -1129,7 +669,18 @@ const svgIcons = {
     </svg>`
 };
 
-/* بيانات الأقسام */
+const examsLink = "https://moeom-my.sharepoint.com/:b:/r/personal/mohamed7732_moe_om/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D9%85%D9%87%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%2F%D8%AC%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%D9%88%D9%81%20%285%20%E2%80%93%2011%29%2Epdf&parent=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D9%85%D9%87%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84&share=cQprKOmjAnZ1SaGSfaCPLutSEgUDBtDthpntfs8ALRBTUFAvYg";
+const schedViewLink = "https://moeom-my.sharepoint.com/:b:/r/personal/mohamed7732_moe_om/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A7%D8%AA%2F%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%84%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86%2Epdf&parent=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A7%D8%AA&share=cQq6IoB6LlyvTqWc0nYi3M1FEgUDvf9mi2%5FBQpGhaD%5F32mpFTQ";
+const schedDownloadLink = "https://moeom-my.sharepoint.com/personal/mohamed7732_moe_om/_layouts/15/download.aspx?share=cQq6IoB6LlyvTqWc0nYi3M1FEgUDvf9mi2%5FBQpGhaD%5F32mpFTQ";
+const galleryLink = "https://moeom-my.sharepoint.com/:i:/r/personal/mohamed7732_moe_om/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A7%D8%AA%2FDD4C1003%2D8C2D%2D4E84%2D9348%2D374C51B5E01E%2EPNG&parent=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A7%D8%AA&share=cQpFSsdG7eg5RZOLCJff4y77EgUD%2DtWoW6YoYgm8ZkMqpUMC3Q";
+
+function xCard(icon, title, url){
+  return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="initiative-item">
+    <div class="initiative-top"><div class="initiative-icon">${icon}</div><div class="initiative-title">${title}</div></div>
+    <div class="initiative-footer"><span>𝕏 عرض التغطية والتفاصيل</span><span>↗</span></div>
+  </a>`;
+}
+
 const sections = [
   {iconKey:"vision", title:"الرؤية والرسالة", sub:"هويتنا وقيمنا",
    content:`
@@ -1160,71 +711,12 @@ const sections = [
    content:`
      <p style="color:#d7e3ee; margin-bottom:12px;">نموذج حي للتكامل الفاعل بين المدرسة والمجتمع المحلي في ولاية عبري؛ اضغط على أي بطاقة للاطلاع على التغطية الإعلامية الكاملة عبر منصة <b>X</b>:</p>
      <div class="initiatives-grid">
-       <a href="https://x.com/EduGovDhr7203/status/2120863118394056766?s=20" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">🎨</div>
-           <div class="initiative-title">المشاركة في ورشة الرسم ببلدة العراقي</div>
-         </div>
-         <div class="initiative-footer">
-           <span>𝕏 عرض التغطية والتفاصيل</span>
-           <span>↗</span>
-         </div>
-       </a>
-
-       <a href="https://x.com/EduGovDhr7203/status/2118570602491765065?a=JhjMONEQRBNepCWmT3Q&s=20" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">🤝</div>
-           <div class="initiative-title">اللقاء التربوي بين الهيئة التعليمية وأولياء الأمور</div>
-         </div>
-         <div class="initiative-footer">
-           <span>𝕏 عرض التغطية والتفاصيل</span>
-           <span>↗</span>
-         </div>
-       </a>
-
-       <a href="https://x.com/EduGovDhr7203/status/2115721914861949140?a=WmZfp2YnBSzJwOKNz-I&s=20" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">🌱</div>
-           <div class="initiative-title">زيارة استطلاعية إلى معرض يوم الزراعة في قاعة المهلب بن أبي صفرة</div>
-         </div>
-         <div class="initiative-footer">
-           <span>𝕏 عرض التغطية والتفاصيل</span>
-           <span>↗</span>
-         </div>
-       </a>
-
-       <a href="https://x.com/EduGovDhr7203/status/2115668971534037006?a=3RNi3n46MMxcFJLBZ7Y&s=20" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">🏛️</div>
-           <div class="initiative-title">زيارة استطلاعية إلى المكتشفات الأثرية بمنطقة العينين بولاية عبري</div>
-         </div>
-         <div class="initiative-footer">
-           <span>𝕏 عرض التغطية والتفاصيل</span>
-           <span>↗</span>
-         </div>
-       </a>
-
-       <a href="https://x.com/EduGovDhr7203/status/2112609176321220990?a=x1n-ZLtUzJCiGlMnYzU&s=20" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">🚦</div>
-           <div class="initiative-title">زيارة إلى معهد السلامة المرورية في محافظة الظاهرة</div>
-         </div>
-         <div class="initiative-footer">
-           <span>𝕏 عرض التغطية والتفاصيل</span>
-           <span>↗</span>
-         </div>
-       </a>
-
-       <a href="https://x.com/EduGovDhr7203/status/2110586048585793981?a=ceWcTRXn0vkek9LtIDs&s=20" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">👨‍👩‍👦‍👦</div>
-           <div class="initiative-title">اجتماع مع مجلس أولياء الأمور</div>
-         </div>
-         <div class="initiative-footer">
-           <span>𝕏 عرض التغطية والتفاصيل</span>
-           <span>↗</span>
-         </div>
-       </a>
+       ${xCard("🎨","المشاركة في ورشة الرسم ببلدة العراقي","https://x.com/EduGovDhr7203/status/2120863118394056766?s=20")}
+       ${xCard("🤝","اللقاء التربوي بين الهيئة التعليمية وأولياء الأمور","https://x.com/EduGovDhr7203/status/2118570602491765065?a=JhjMONEQRBNepCWmT3Q&s=20")}
+       ${xCard("🌱","زيارة استطلاعية إلى معرض يوم الزراعة في قاعة المهلب بن أبي صفرة","https://x.com/EduGovDhr7203/status/2115721914861949140?a=WmZfp2YnBSzJwOKNz-I&s=20")}
+       ${xCard("🏛️","زيارة استطلاعية إلى المكتشفات الأثرية بمنطقة العينين بولاية عبري","https://x.com/EduGovDhr7203/status/2115668971534037006?a=3RNi3n46MMxcFJLBZ7Y&s=20")}
+       ${xCard("🚦","زيارة إلى معهد السلامة المرورية في محافظة الظاهرة","https://x.com/EduGovDhr7203/status/2112609176321220990?a=x1n-ZLtUzJCiGlMnYzU&s=20")}
+       ${xCard("👨‍👩‍👦‍👦","اجتماع مع مجلس أولياء الأمور","https://x.com/EduGovDhr7203/status/2110586048585793981?a=ceWcTRXn0vkek9LtIDs&s=20")}
      </div>`},
 
   {iconKey:"awards", title:"الإنجازات والجوائز", sub:"لوحة شرف المدرسة",
@@ -1234,16 +726,14 @@ const sections = [
    content:`
      <p>حرصاً على تنظيم العملية الاختبارية، نرفق لكم الإرشادات والجدول الزمني للاختبارات النهائية:</p>
      <div class="initiatives-grid" style="margin:14px 0 18px;">
-       <a href="https://moeom-my.sharepoint.com/:b:/r/personal/mohamed7732_moe_om/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D9%85%D9%87%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%2F%D8%AC%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%D9%88%D9%81%20%285%20%E2%80%93%2011%29%2Epdf&parent=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D9%85%D9%87%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84&share=cQprKOmjAnZ1SaGSfaCPLutSEgUDBtDthpntfs8ALRBTUFAvYg" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">📝</div>
-           <div class="initiative-title">جدول الاختبارات النهائية (PDF)</div>
-         </div>
-         <div class="initiative-footer">
-           <span>📄 فتح ومعاينة جدول الاختبارات</span>
-           <span>↗</span>
-         </div>
+       <a href="${examsLink}" target="_blank" rel="noopener noreferrer" class="initiative-item">
+         <div class="initiative-top"><div class="initiative-icon">📝</div><div class="initiative-title">جدول الاختبارات النهائية (PDF)</div></div>
+         <div class="initiative-footer"><span>📄 فتح ومعاينة جدول الاختبارات</span><span>↗</span></div>
        </a>
+       <div class="initiative-item" style="cursor:pointer;" onclick="openExamTiming()">
+         <div class="initiative-top"><div class="initiative-icon">⏱️</div><div class="initiative-title">توقيت الاختبار</div></div>
+         <div class="initiative-footer"><span>🕐 عرض موعد البدء والمدة المتبقية</span><span>↗</span></div>
+       </div>
      </div>
      <div style="background:rgba(201,162,39,0.15); border:1px solid rgba(201,162,39,0.4); border-radius:12px; padding:14px; margin:14px 0;">
        <p style="margin:0; font-weight:700; color:var(--gold);">📌 تنبيهات هامة لأبنائنا الطلبة:</p>
@@ -1254,38 +744,23 @@ const sections = [
        </ul>
      </div>
      <div style="margin-top:12px;">
-       <a href="https://moeom-my.sharepoint.com/:b:/r/personal/mohamed7732_moe_om/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D9%85%D9%87%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%2F%D8%AC%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%D9%88%D9%81%20%285%20%E2%80%93%2011%29%2Epdf&parent=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D9%85%D9%87%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84&share=cQprKOmjAnZ1SaGSfaCPLutSEgUDBtDthpntfs8ALRBTUFAvYg" target="_blank" rel="noopener noreferrer" class="btn-link">
-         📋 استعراض جدول الاختبارات النهائية
-       </a>
-     </div>
-   `},
+       <a href="${examsLink}" target="_blank" rel="noopener noreferrer" class="btn-link">📋 استعراض جدول الاختبارات النهائية</a>
+     </div>`},
 
   {iconKey:"schedule", title:"الجدول المدرسي", sub:"الحصص والجدول العام للمعلمين", isWide: true,
    content:`
      <div class="schedule-split-layout">
-       
-       <!-- الجهة اليمنى: الجدول العام للمعلمين -->
        <div class="schedule-right-pane">
          <span style="font-size:2.6rem; display:block; margin-bottom:8px;">📑</span>
          <h4 style="color:var(--gold-light); margin-bottom:8px; font-size:1.2rem;">الجدول العام للمعلمين</h4>
-         <p style="font-size:0.92rem; color:#d7e3ee; margin-bottom:18px; line-height:1.7;">
-           يمكنكم الاطلاع المباشر أو تحميل نسخة الجدول المدرسي العام بصيغة PDF:
-         </p>
+         <p style="font-size:0.92rem; color:#d7e3ee; margin-bottom:18px; line-height:1.7;">يمكنكم الاطلاع المباشر أو تحميل نسخة الجدول المدرسي العام بصيغة PDF:</p>
          <div style="display:flex; flex-direction:column; gap:12px;">
-           <a href="https://moeom-my.sharepoint.com/:b:/r/personal/mohamed7732_moe_om/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A7%D8%AA%2F%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%84%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86%2Epdf&parent=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A7%D8%AA&share=cQq6IoB6LlyvTqWc0nYi3M1FEgUDvf9mi2%5FBQpGhaD%5F32mpFTQ" target="_blank" rel="noopener noreferrer" class="btn-link" style="margin:0; justify-content:center;">
-             👁️ فتح ومعاينة عبر OneDrive
-           </a>
-           <a href="https://moeom-my.sharepoint.com/personal/mohamed7732_moe_om/_layouts/15/download.aspx?share=cQq6IoB6LlyvTqWc0nYi3M1FEgUDvf9mi2%5FBQpGhaD%5F32mpFTQ" target="_blank" rel="noopener noreferrer" class="btn-link" style="margin:0; justify-content:center; background:linear-gradient(135deg, var(--gold), #ffde7a); color:#0a2540;">
-             📥 تحميل مباشر (PDF)
-           </a>
+           <a href="${schedViewLink}" target="_blank" rel="noopener noreferrer" class="btn-link" style="margin:0; justify-content:center;">👁️ فتح ومعاينة عبر OneDrive</a>
+           <a href="${schedDownloadLink}" target="_blank" rel="noopener noreferrer" class="btn-link" style="margin:0; justify-content:center; background:linear-gradient(135deg, var(--gold), #ffde7a); color:#0a2540;">📥 تحميل مباشر (PDF)</a>
          </div>
        </div>
-
-       <!-- الجهة اليسرى: توقيت الحصص ثابت -->
        <div class="schedule-left-pane">
-         <h4 style="color:var(--gold-light); margin-bottom:12px; font-size:1.05rem; display:flex; align-items:center; gap:6px;">
-           ⏰ توقيت الحصص واليوم الدراسي
-         </h4>
+         <h4 style="color:var(--gold-light); margin-bottom:12px; font-size:1.05rem; display:flex; align-items:center; gap:6px;">⏰ توقيت الحصص واليوم الدراسي</h4>
          <ul class="timing-list">
            <li><strong>طابور الصباح</strong><span>٧:٢٠ – ٧:٣٥ ص</span></li>
            <li><strong>الحصة الأولى</strong><span>٧:٣٥ – ٨:١٥ ص</span></li>
@@ -1299,22 +774,15 @@ const sections = [
            <li><strong>الحصة الثامنة</strong><span>١:١٠ – ١:٥٠ م</span></li>
          </ul>
        </div>
-
      </div>`},
 
   {iconKey:"gallery", title:"معرض الصور", sub:"توثيق الفعاليات المدرسية",
    content:`
      <p style="color:#d7e3ee; margin-bottom:14px;">معرض تفاعلي يوثق أنشطة المدرسة، التكريمات، والمناسبات الوطنية والطلابية في مدرسة عباد بن بشر 🇴🇲</p>
      <div class="initiatives-grid">
-       <a href="https://moeom-my.sharepoint.com/:i:/r/personal/mohamed7732_moe_om/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A7%D8%AA%2FDD4C1003%2D8C2D%2D4E84%2D9348%2D374C51B5E01E%2EPNG&parent=%2Fpersonal%2Fmohamed7732%5Fmoe%5Fom%2FDocuments%2F%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A7%D8%AA&share=cQpFSsdG7eg5RZOLCJff4y77EgUD%2DtWoW6YoYgm8ZkMqpUMC3Q" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">🇴🇲</div>
-           <div class="initiative-title">العيد الوطني</div>
-         </div>
-         <div class="initiative-footer">
-           <span>🖼️ فتح ومعاينة الألبوم</span>
-           <span>↗</span>
-         </div>
+       <a href="${galleryLink}" target="_blank" rel="noopener noreferrer" class="initiative-item">
+         <div class="initiative-top"><div class="initiative-icon">🇴🇲</div><div class="initiative-title">العيد الوطني</div></div>
+         <div class="initiative-footer"><span>🖼️ فتح ومعاينة الألبوم</span><span>↗</span></div>
        </a>
      </div>`},
 
@@ -1323,14 +791,8 @@ const sections = [
      <p style="color:#d7e3ee; margin-bottom:14px;">جماعات الأنشطة المدرسية والفعاليات والمسابقات العلمية والثقافية لطلبة المدرسة 🌟</p>
      <div class="initiatives-grid">
        <a href="https://j.top4top.io/p_3970uel8b1.jpg" target="_blank" rel="noopener noreferrer" class="initiative-item">
-         <div class="initiative-top">
-           <div class="initiative-icon">🌍</div>
-           <div class="initiative-title">جدول فعاليات أسبوع الوعي الجغرافي</div>
-         </div>
-         <div class="initiative-footer">
-           <span>🖼️ فتح الجدول في صفحة مستقلة</span>
-           <span>↗</span>
-         </div>
+         <div class="initiative-top"><div class="initiative-icon">🌍</div><div class="initiative-title">جدول فعاليات أسبوع الوعي الجغرافي</div></div>
+         <div class="initiative-footer"><span>🖼️ فتح الجدول في صفحة مستقلة</span><span>↗</span></div>
        </a>
      </div>`},
 
@@ -1344,24 +806,19 @@ const sections = [
      </ul>
      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;">
        <a href="tel:22495143" class="btn-link">📞 اتصال هاتفي الآن (٢٢٤٩٥١٤٣)</a>
-       <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="btn-link" style="background:linear-gradient(135deg, #1d9bf0, #0B6B3A); color:#fff;">
-         🐦 زيارة حساب المدرسة على منصة X
-       </a>
+       <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="btn-link" style="background:linear-gradient(135deg, #1d9bf0, #0B6B3A); color:#fff;">🐦 زيارة حساب المدرسة على منصة X</a>
      </div>`},
 
   {iconKey:"indicators", title:"لوحة المؤشرات", sub:"التحصيل والتطوير الذاتي",
    content:`<p>نظام داخلي لمتابعة مؤشرات الأداء المدرسي والتحصيل الدراسي لطلبة الصفوف (٥-٩) لدعم مسيرة التميز والإتقان.</p>`},
 ];
 
-/* توليد البطاقات بأيقونات SVG فائقة العصرية */
 const grid = document.getElementById('grid');
 sections.forEach((s, i) => {
   const div = document.createElement('div');
   div.className = 'card';
   div.innerHTML = `
-    <div class="icon-wrap">
-      ${svgIcons[s.iconKey]}
-    </div>
+    <div class="icon-wrap">${svgIcons[s.iconKey]}</div>
     <h3>${s.title}</h3>
     <small>${s.sub}</small>
   `;
@@ -1369,32 +826,187 @@ sections.forEach((s, i) => {
   grid.appendChild(div);
 });
 
-/* التحكم بالنافذة المنبثقة */
 function openModal(i){
   const modalBox = document.querySelector('.modal');
-  if (sections[i].isWide) {
-    modalBox.classList.add('wide-modal');
-  } else {
-    modalBox.classList.remove('wide-modal');
-  }
+  modalBox.classList.remove('exam-fit');
+  if (sections[i].isWide) modalBox.classList.add('wide-modal');
+  else modalBox.classList.remove('wide-modal');
   const iconMarkup = `<span style="display:inline-block;width:34px;height:34px;vertical-align:middle;margin-left:8px;">${svgIcons[sections[i].iconKey]}</span>`;
   document.getElementById('modalTitle').innerHTML = `${iconMarkup} ${sections[i].title}`;
   document.getElementById('modalBody').innerHTML = sections[i].content;
   document.getElementById('modal').classList.add('active');
   document.body.style.overflow = 'hidden';
 }
+/* ===== توقيت الاختبار ===== */
+const EXAM_DATE = '2026-12-20'; /* الأحد 20/12 — بتوقيت مسقط (+04:00) */
+const examGroups = [
+  {label:'جميع الصفوف: الخامس والسادس والسابع والثامن والتاسع', startH:8, startM:0, endH:9, endM:30, startTxt:'٨:٠٠ ص', endTxt:'٩:٣٠ ص', durTxt:'ساعة ونصف'}
+];
+let examTimer = null;
+
+function examDate(h, m){
+  return new Date(`${EXAM_DATE}T${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:00+04:00`);
+}
+function cdHTML(ms){
+  ms = Math.max(0, ms);
+  const t = Math.floor(ms/1000);
+  const d = Math.floor(t/86400), h = Math.floor((t%86400)/3600), m = Math.floor((t%3600)/60), s = t%60;
+  const p = n => String(n).padStart(2,'0');
+  return `<div class="cd-row">
+    <div class="cd-box"><b>${p(d)}</b><small>يوم</small></div>
+    <div class="cd-box"><b>${p(h)}</b><small>ساعة</small></div>
+    <div class="cd-box"><b>${p(m)}</b><small>دقيقة</small></div>
+    <div class="cd-box"><b>${p(s)}</b><small>ثانية</small></div>
+  </div>`;
+}
+function openExamTiming(){
+  const body = document.getElementById('modalBody');
+  const examIdx = sections.findIndex(s => s.iconKey === 'exams');
+  const g = examGroups[0];
+  const R = 88, C = 2 * Math.PI * R;
+  document.querySelector('.modal').classList.add('wide-modal','exam-fit');
+  body.innerHTML = `
+    <div class="x-bar">
+      <div class="x-bar-l">
+        <div class="x-ico">📐</div>
+        <div>
+          <div class="x-title">اختبار مادة الرياضيات</div>
+          <div class="x-sub">${g.label}</div>
+        </div>
+        <div class="x-chip">📅 الأحد ٢٠ / ١٢ / ٢٠٢٦</div>
+      </div>
+      <div class="x-bar-r">
+        <div class="x-clock"><small>الوقت الآن · توقيت مسقط</small><b id="exNow">--:--:--</b></div>
+        <button class="exam-back" onclick="stopExamTimer(); openModal(${examIdx})">→ رجوع</button>
+      </div>
+    </div>
+
+    <div class="x-grid">
+      <section class="x-sec x-ring-box" id="exGlass">
+        <div class="x-sec-h"><i>١</i>الحالة الحالية</div>
+        <div class="x-ring">
+          <svg viewBox="0 0 200 200">
+            <defs><linearGradient id="exGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0B6B3A"/><stop offset="55%" stop-color="#00E0C6"/><stop offset="100%" stop-color="#ffdf79"/>
+            </linearGradient></defs>
+            <circle class="tick" cx="100" cy="100" r="97"/>
+            <circle class="trk" cx="100" cy="100" r="${R}"/>
+            <circle class="prg" id="exRing" cx="100" cy="100" r="${R}" stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${C.toFixed(2)}"/>
+          </svg>
+          <div class="x-ring-c">
+            <div class="x-ring-l" id="exRingLabel">—</div>
+            <div class="x-ring-t" id="exRingTime">00:00:00</div>
+            <div class="x-ring-d" id="exRingDays"></div>
+            <div class="x-ring-p" id="exRingPct"></div>
+          </div>
+        </div>
+        <div style="text-align:center" id="exStatus0"></div>
+      </section>
+
+      <section class="x-sec">
+        <div class="x-sec-h"><i>٢</i>العدّ التنازلي</div>
+        <div class="x-cd-stack">
+          <div class="cd-panel" id="exPanelS0">
+            <div class="cd-title">⏱️ المتبقي حتى بدء الاختبار</div>
+            <div id="exStart0"></div>
+          </div>
+          <div class="cd-panel" id="exPanelE0">
+            <div class="cd-title">🏁 المتبقي حتى انتهاء الاختبار</div>
+            <div id="exEnd0"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="x-sec">
+        <div class="x-sec-h"><i>٣</i>المسار الزمني</div>
+        <div class="ex-tl">
+          <div class="ex-step" id="exStepA"><div class="ex-dot">🏫</div><div class="ex-step-info"><span class="ex-step-name">الحضور إلى المدرسة</span><span class="ex-step-time">٧:٣٠ ص</span></div></div>
+          <div class="ex-step" id="exStepB"><div class="ex-dot">✍️</div><div class="ex-step-info"><span class="ex-step-name">بداية الاختبار</span><span class="ex-step-time">${g.startTxt}</span></div></div>
+          <div class="ex-step" id="exStepC"><div class="ex-dot">🏁</div><div class="ex-step-info"><span class="ex-step-name">نهاية الاختبار</span><span class="ex-step-time">${g.endTxt}</span></div></div>
+        </div>
+        <div class="ex-dur-pill"><span>⏳ مدة الاختبار</span><b>${g.durTxt}</b></div>
+      </section>
+    </div>
+
+    <div class="x-grid2">
+      <section class="x-sec">
+        <div class="x-sec-h"><i>٤</i>تقدّم وقت الاختبار</div>
+        <div class="ex-bar-meta"><span>نسبة الوقت المنقضي</span><b id="exPct0">٠٪</b></div>
+        <div class="ex-bar"><div class="ex-bar-fill" id="exBar0"></div></div>
+        <div class="ex-note" id="exNote0"></div>
+      </section>
+      <section class="x-sec">
+        <div class="x-sec-h"><i>٥</i>تنبيهات للطلبة</div>
+        <ul class="x-rules">
+          <li>🏫 الحضور قبل الاختبار بنصف ساعة</li>
+          <li>👔 الزي العماني الرسمي والأدوات المدرسية</li>
+          <li>📵 يمنع إدخال الهواتف والساعات الذكية</li>
+        </ul>
+      </section>
+    </div>
+  `;
+  stopExamTimer();
+  tickExam();
+  examTimer = setInterval(tickExam, 1000);
+}
+function tickExam(){
+  const now = new Date();
+  const nowEl = document.getElementById('exNow');
+  if(!nowEl) return;
+  try{ nowEl.textContent = now.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false,timeZone:'Asia/Muscat'}); }catch(e){}
+  const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+  const p2 = n => String(n).padStart(2,'0');
+  const hms = ms => { ms = Math.max(0, ms); const t = Math.floor(ms/1000); return {d:Math.floor(t/86400), str:`${p2(Math.floor((t%86400)/3600))}:${p2(Math.floor((t%3600)/60))}:${p2(t%60)}`}; };
+  const g = examGroups[0];
+  const st = examDate(g.startH, g.startM), en = examDate(g.endH, g.endM);
+  const arrive = new Date(st.getTime() - 30*60000);
+  let state, pct = 0, note = '', label, left;
+  if(now < st){
+    state = 'wait'; label = 'يبدأ الاختبار بعد'; left = st - now;
+    note = 'يرجى الحضور قبل موعد الاختبار بنصف ساعة على الأقل 🏫';
+  } else if(now < en){
+    state = 'live'; label = 'المتبقي لانتهاء الاختبار'; left = en - now;
+    pct = (now - st) / (en - st) * 100;
+    note = 'بالتوفيق لأبنائنا الطلبة 🌟';
+  } else {
+    state = 'done'; label = 'انتهى الاختبار'; left = 0; pct = 100;
+    note = 'انتهى وقت الاختبار ✅';
+  }
+  const labels = {wait:'لم يبدأ بعد', live:'جارٍ الآن', done:'انتهى الاختبار'};
+  document.getElementById('exStatus0').innerHTML = `<span class="exam-status ${state}"><span class="dot"></span>${labels[state]}</span>`;
+  document.getElementById('exGlass').classList.toggle('is-live', state==='live');
+  const h = hms(left);
+  document.getElementById('exRingLabel').textContent = label;
+  document.getElementById('exRingTime').textContent = state==='done' ? '✓' : h.str;
+  document.getElementById('exRingDays').textContent = (state==='wait' && h.d>0) ? `+ ${toAr(h.d)} ${h.d===1?'يوم':'أيام'}` : '';
+  document.getElementById('exRingPct').textContent = state==='live' ? `${toAr(Math.floor(pct))}٪ منقضٍ` : '';
+  const C = 2*Math.PI*88;
+  document.getElementById('exRing').setAttribute('stroke-dashoffset', (C*(1-pct/100)).toFixed(2));
+  ['exStepA','exStepB','exStepC'].forEach(id=>{ const e=document.getElementById(id); if(!e.dataset.ic) e.dataset.ic = e.querySelector('.ex-dot').textContent; });
+  const stepState = (id, s) => { const e = document.getElementById(id); e.className = 'ex-step ' + s; e.querySelector('.ex-dot').textContent = s==='done' ? '✓' : e.dataset.ic; };
+  stepState('exStepA', now >= arrive ? 'done' : 'active');
+  stepState('exStepB', now >= st ? 'done' : (now >= arrive ? 'active' : 'pending'));
+  stepState('exStepC', now >= en ? 'done' : (now >= st ? 'active' : 'pending'));
+  document.getElementById('exPanelS0').classList.toggle('active', state==='wait');
+  document.getElementById('exPanelE0').classList.toggle('active', state==='live');
+  document.getElementById('exStart0').innerHTML = cdHTML(st - now);
+  document.getElementById('exEnd0').innerHTML = cdHTML(en - now);
+  document.getElementById('exBar0').style.width = pct.toFixed(1)+'%';
+  document.getElementById('exPct0').textContent = toAr(Math.floor(pct))+'٪';
+  document.getElementById('exNote0').textContent = note;
+}
+function stopExamTimer(){
+  if(examTimer){ clearInterval(examTimer); examTimer = null; }
+}
+
 function closeModal(){
+  stopExamTimer();
   document.getElementById('modal').classList.remove('active');
   document.body.style.overflow = 'auto';
 }
-document.getElementById('modal').addEventListener('click', e => {
-  if(e.target.id === 'modal') closeModal();
-});
-document.addEventListener('keydown', e => {
-  if(e.key === 'Escape') closeModal();
-});
+document.getElementById('modal').addEventListener('click', e => { if(e.target.id === 'modal') closeModal(); });
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal(); });
 
-/* الدخول للمنصة (فقط عند النقر) */
 function enterPlatform(){
   const w = document.getElementById('welcome');
   const m = document.getElementById('main');
@@ -1403,36 +1015,25 @@ function enterPlatform(){
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-/* الساعة والتاريخ الحي بتوقيت سلطنة عمان */
 function updateClock(){
   const dEl = document.getElementById('todayDate');
   const tEl = document.getElementById('nowTime');
   if (!dEl || !tEl) return;
-
   const now = new Date();
-
   try {
     const dateOpts = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Muscat' };
     const timeOpts = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true, timeZone: 'Asia/Muscat' };
-    
     dEl.textContent = now.toLocaleDateString('ar-OM', dateOpts);
     tEl.textContent = now.toLocaleTimeString('ar-OM', timeOpts);
   } catch (err) {
     const days = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
     const months = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
-    
-    const dayName = days[now.getDay()];
-    const day = now.getDate();
-    const monthName = months[now.getMonth()];
-    const year = now.getFullYear();
-    
     let hours = now.getHours();
     const minutes = String(now.getMinutes()).padStart(2, '0');
     const seconds = String(now.getSeconds()).padStart(2, '0');
     const ampm = hours >= 12 ? 'م' : 'ص';
     hours = hours % 12 || 12;
-
-    dEl.textContent = `${dayName}، ${day} ${monthName} ${year}`;
+    dEl.textContent = `${days[now.getDay()]}، ${now.getDate()} ${months[now.getMonth()]} ${now.getFullYear()}`;
     tEl.textContent = `${hours}:${minutes}:${seconds} ${ampm}`;
   }
 }
