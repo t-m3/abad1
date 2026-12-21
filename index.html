@@ -358,10 +358,10 @@
     footer strong{color:var(--gold-light)}
     .exam-back{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);color:var(--cream);padding:7px 16px;border-radius:30px;cursor:pointer;font-weight:700;font-size:.85rem;transition:.25s;}
     .exam-back:hover{border-color:var(--neon);color:var(--neon);transform:translateX(3px);}
-    .modal.exam-fit{max-width:1120px;max-height:97vh;padding:14px 20px 16px;}
+    .modal.exam-fit{max-width:98vw;width:98vw;max-height:97vh;padding:14px 20px 16px;}
     .modal.exam-fit h2{margin-bottom:8px;font-size:1.05rem;padding-left:44px;}
     .modal.exam-fit .close-btn{top:10px;left:12px;width:34px;height:34px;}
-    .x-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;margin-bottom:10px;border-radius:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='120' viewBox='0 0 220 120'%3E%3Ccircle cx='170' cy='60' r='52' fill='none' stroke='%23ffdf79' stroke-opacity='.28' stroke-width='1.5'/%3E%3Cellipse cx='170' cy='60' rx='22' ry='52' fill='none' stroke='%23ffdf79' stroke-opacity='.25' stroke-width='1.2'/%3E%3Cellipse cx='170' cy='60' rx='52' ry='20' fill='none' stroke='%23ffdf79' stroke-opacity='.22' stroke-width='1.2'/%3E%3Cpath d='M118 60H222M170 8V112' stroke='%23ffdf79' stroke-opacity='.2' stroke-width='1'/%3E%3C/svg%3E") no-repeat left center / auto 100%, linear-gradient(120deg,#8a5a16 0%,#6b4a1c 30%,#0a4a52 70%,#0b2a4a 100%);border:1px solid rgba(255,255,255,.14);box-shadow:0 8px 22px rgba(0,0,0,.35), inset 0 1px 1px rgba(255,255,255,.2);}
+    .x-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;margin-bottom:10px;border-radius:16px;background:linear-gradient(120deg,#0b6b3a 0%,#0a4a52 55%,#0b2a4a 100%);border:1px solid rgba(255,255,255,.14);box-shadow:0 8px 22px rgba(0,0,0,.35), inset 0 1px 1px rgba(255,255,255,.2);}
     .x-bar-l{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
     .x-ico{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2);}
     .x-title{font-size:1.3rem;font-weight:900;color:#fff;line-height:1.2;}
@@ -430,6 +430,29 @@
     .ex-note{margin-top:9px;font-size:.82rem;color:#cfe3ee;text-align:center;background:rgba(0,224,198,.07);border:1px solid rgba(0,224,198,.2);border-radius:10px;padding:6px;font-weight:700;}
     .x-rules{list-style:none !important;padding:0 !important;margin:0;display:flex;flex-direction:column;gap:5px;}
     .x-rules li{margin:0 !important;display:flex;align-items:center;gap:8px;font-size:.8rem !important;line-height:1.4 !important;color:#dce7f2 !important;background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.3);border-radius:10px;padding:5px 10px;}
+    .xg-wrap{direction:rtl;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px;}
+    .xg{--acc:#35d07f;border-top:4px solid var(--acc);}
+    .xg.eng{--acc:#4aa8ff;}
+    .xg-h{display:flex;align-items:center;gap:12px;padding-bottom:9px;margin-bottom:10px;border-bottom:1px solid rgba(255,255,255,.1);}
+    .xg-ico{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;background:rgba(0,0,0,.3);border:2px solid var(--acc);flex-shrink:0;}
+    .xg-t{font-size:1.2rem;font-weight:900;color:#fff;line-height:1.2;}
+    .xg-g{font-size:.8rem;color:var(--acc);font-weight:800;margin-top:2px;}
+    .xg-dur{margin-right:auto;text-align:center;background:rgba(0,0,0,.3);border:1px dashed var(--acc);border-radius:12px;padding:4px 12px;font-size:.72rem;color:#cfe3ee;font-weight:700;}
+    .xg-dur b{display:block;font-size:.95rem;color:var(--acc);}
+    .xg-body{display:grid;grid-template-columns:170px 1fr;gap:12px;align-items:center;}
+    .xg .x-ring{width:170px;}
+    .xg .x-ring-t{font-size:1.4rem;}
+    .xg .x-cd-stack{gap:8px;}
+    .xt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 8px;}
+    .xt-i{text-align:center;border-radius:12px;padding:5px 4px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);color:#92a7bd;font-size:.74rem;font-weight:700;transition:.4s;}
+    .xt-i b{display:block;font-size:.95rem;font-weight:900;direction:ltr;color:#c7d6e4;}
+    .xt-i.done{background:rgba(0,224,198,.1);border-color:rgba(0,224,198,.4);color:var(--neon);}
+    .xt-i.done b{color:var(--neon);}
+    .xt-i.active{background:rgba(201,162,39,.2);border-color:var(--gold-light);color:var(--gold-light);}
+    .xt-i.active b{color:var(--gold-light);}
+    .x-rules.row{flex-direction:row;flex-wrap:wrap;justify-content:center;}
+    @media(max-width:900px){.xg-body{grid-template-columns:1fr;}.xg .x-ring{margin:0 auto;}.xg-t{font-size:1rem;}.xg-ico{display:none;}}
+    @media(max-width:560px){.xg-wrap{grid-template-columns:1fr;}}
     @media(min-width:721px) and (max-height:700px){
       .x-ring{width:min(160px,100%);}
       .x-ring-t{font-size:1.35rem;}
@@ -838,9 +861,14 @@ function openModal(i){
   document.body.style.overflow = 'hidden';
 }
 /* ===== توقيت الاختبار ===== */
-const EXAM_DATE = '2026-12-21'; /* الاثنين 21/12 — بتوقيت مسقط (+04:00) */
+const EXAM_DATE = '2026-12-22'; /* الثلاثاء 22/12 — بتوقيت مسقط (+04:00) */
 const examGroups = [
-  {label:'جميع الصفوف: الخامس والسادس والسابع والثامن والتاسع', startH:8, startM:0, endH:9, endM:30, startTxt:'٨:٠٠ ص', endTxt:'٩:٣٠ ص', durTxt:'ساعة ونصف'}
+  {key:'islam', cls:'islam', icon:'🕌', subject:'التربية الإسلامية', grades:'الصفوف: الخامس · السادس · السابع · الثامن',
+   startH:8, startM:0, endH:10, endM:0, startTxt:'٨:٠٠ ص', endTxt:'١٠:٠٠ ص', arriveTxt:'٧:٣٠ ص', durTxt:'ساعتان',
+   luck:'🕌 بالتوفيق لأبنائنا طلبة الصفوف (٥ – ٨) في اختبار التربية الإسلامية 🌟'},
+  {key:'eng', cls:'eng', icon:'🔤', subject:'اللغة الإنجليزية', grades:'الصف التاسع',
+   startH:8, startM:0, endH:10, endM:0, startTxt:'٨:٠٠ ص', endTxt:'١٠:٠٠ ص', arriveTxt:'٧:٣٠ ص', durTxt:'ساعتان',
+   luck:'🔤 بالتوفيق لأبنائنا طلبة الصف التاسع في اختبار اللغة الإنجليزية 🌟'}
 ];
 let examTimer = null;
 
@@ -859,93 +887,78 @@ function cdHTML(ms){
     <div class="cd-box"><b>${p(s)}</b><small>ثانية</small></div>
   </div>`;
 }
+function groupHTML(g){
+  const k = g.key, R = 88, C = 2 * Math.PI * R;
+  return `
+  <section class="x-sec xg ${g.cls}" id="g_${k}">
+    <div class="xg-h">
+      <div class="xg-ico">${g.icon}</div>
+      <div><div class="xg-t">اختبار ${g.subject}</div><div class="xg-g">${g.grades}</div></div>
+      <div class="xg-dur">⏳ المدة<b>${g.durTxt}</b></div>
+    </div>
+    <div class="xg-body">
+      <div class="x-ring-box" style="display:flex;flex-direction:column;align-items:center;">
+        <div class="x-ring">
+          <svg viewBox="0 0 200 200">
+            <defs><linearGradient id="grad_${k}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0B6B3A"/><stop offset="55%" stop-color="#00E0C6"/><stop offset="100%" stop-color="#ffdf79"/>
+            </linearGradient></defs>
+            <circle class="tick" cx="100" cy="100" r="97"/>
+            <circle class="trk" cx="100" cy="100" r="${R}"/>
+            <circle class="prg" id="ring_${k}" style="stroke:url(#grad_${k})" cx="100" cy="100" r="${R}" stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${C.toFixed(2)}"/>
+          </svg>
+          <div class="x-ring-c">
+            <div class="x-ring-l" id="rl_${k}">—</div>
+            <div class="x-ring-t" id="rt_${k}">00:00:00</div>
+            <div class="x-ring-d" id="rd_${k}"></div>
+            <div class="x-ring-p" id="rp_${k}"></div>
+          </div>
+        </div>
+        <div id="st_${k}"></div>
+      </div>
+      <div class="x-cd-stack">
+        <div class="cd-panel" id="ps_${k}"><div class="cd-title">⏱️ المتبقي حتى بدء الاختبار</div><div id="cs_${k}"></div></div>
+        <div class="cd-panel" id="pe_${k}"><div class="cd-title">🏁 المتبقي حتى انتهاء الاختبار</div><div id="ce_${k}"></div></div>
+      </div>
+    </div>
+    <div class="xt">
+      <div class="xt-i" id="ta_${k}">🏫 الحضور<b>${g.arriveTxt}</b></div>
+      <div class="xt-i" id="tb_${k}">✍️ البداية<b>${g.startTxt}</b></div>
+      <div class="xt-i" id="tc_${k}">🏁 النهاية<b>${g.endTxt}</b></div>
+    </div>
+    <div class="ex-bar-meta"><span>نسبة الوقت المنقضي</span><b id="pc_${k}">٠٪</b></div>
+    <div class="ex-bar"><div class="ex-bar-fill" id="bar_${k}"></div></div>
+    <div class="ex-note" id="nt_${k}"></div>
+  </section>`;
+}
 function openExamTiming(){
   const body = document.getElementById('modalBody');
   const examIdx = sections.findIndex(s => s.iconKey === 'exams');
-  const g = examGroups[0];
-  const R = 88, C = 2 * Math.PI * R;
   document.querySelector('.modal').classList.add('wide-modal','exam-fit');
   body.innerHTML = `
     <div class="x-bar">
       <div class="x-bar-l">
-        <div class="x-ico">🌍</div>
+        <div class="x-ico">📝</div>
         <div>
-          <div class="x-title">اختبار مادة الدراسات الاجتماعية</div>
-          <div class="x-sub">${g.label}</div>
+          <div class="x-title">جدول اختبارات يوم الثلاثاء</div>
+          <div class="x-sub">مدرسة عباد بن بشر للتعليم الأساسي (٥-٩)</div>
         </div>
-        <div class="x-chip">📅 الاثنين ٢١ / ١٢ / ٢٠٢٦</div>
-        <div class="x-chip">🧭  · الدراسات الاجتماعية · </div>
+        <div class="x-chip">📅 الثلاثاء ٢٢ / ١٢ / ٢٠٢٦</div>
       </div>
       <div class="x-bar-r">
         <div class="x-clock"><small>الوقت الآن · توقيت مسقط</small><b id="exNow">--:--:--</b></div>
         <button class="exam-back" onclick="stopExamTimer(); openModal(${examIdx})">→ رجوع</button>
       </div>
     </div>
-
-    <div class="x-grid">
-      <section class="x-sec x-ring-box" id="exGlass">
-        <div class="x-sec-h"><i>١</i>الحالة الحالية</div>
-        <div class="x-ring">
-          <svg viewBox="0 0 200 200">
-            <defs><linearGradient id="exGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#C9822A"/><stop offset="55%" stop-color="#00E0C6"/><stop offset="100%" stop-color="#ffdf79"/>
-            </linearGradient></defs>
-            <circle class="tick" cx="100" cy="100" r="97"/>
-            <circle class="trk" cx="100" cy="100" r="${R}"/>
-            <circle class="prg" id="exRing" cx="100" cy="100" r="${R}" stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${C.toFixed(2)}"/>
-          </svg>
-          <div class="x-ring-c">
-            <div class="x-ring-l" id="exRingLabel">—</div>
-            <div class="x-ring-t" id="exRingTime">00:00:00</div>
-            <div class="x-ring-d" id="exRingDays"></div>
-            <div class="x-ring-p" id="exRingPct"></div>
-          </div>
-        </div>
-        <div style="text-align:center" id="exStatus0"></div>
-      </section>
-
-      <section class="x-sec">
-        <div class="x-sec-h"><i>٢</i>العدّ التنازلي</div>
-        <div class="x-cd-stack">
-          <div class="cd-panel" id="exPanelS0">
-            <div class="cd-title">⏱️ المتبقي حتى بدء الاختبار</div>
-            <div id="exStart0"></div>
-          </div>
-          <div class="cd-panel" id="exPanelE0">
-            <div class="cd-title">🏁 المتبقي حتى انتهاء الاختبار</div>
-            <div id="exEnd0"></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="x-sec">
-        <div class="x-sec-h"><i>٣</i>المسار الزمني</div>
-        <div class="ex-tl">
-          <div class="ex-step" id="exStepA"><div class="ex-dot">🏫</div><div class="ex-step-info"><span class="ex-step-name">الحضور إلى المدرسة</span><span class="ex-step-time">٧:٣٠ ص</span></div></div>
-          <div class="ex-step" id="exStepB"><div class="ex-dot">✍️</div><div class="ex-step-info"><span class="ex-step-name">بداية الاختبار</span><span class="ex-step-time">${g.startTxt}</span></div></div>
-          <div class="ex-step" id="exStepC"><div class="ex-dot">🏁</div><div class="ex-step-info"><span class="ex-step-name">نهاية الاختبار</span><span class="ex-step-time">${g.endTxt}</span></div></div>
-        </div>
-        <div class="ex-dur-pill"><span>⏳ مدة الاختبار</span><b>${g.durTxt}</b></div>
-      </section>
-    </div>
-
-    <div class="x-grid2">
-      <section class="x-sec">
-        <div class="x-sec-h"><i>٤</i>تقدّم وقت الاختبار</div>
-        <div class="ex-bar-meta"><span>نسبة الوقت المنقضي</span><b id="exPct0">٠٪</b></div>
-        <div class="ex-bar"><div class="ex-bar-fill" id="exBar0"></div></div>
-        <div class="ex-note" id="exNote0"></div>
-      </section>
-      <section class="x-sec">
-        <div class="x-sec-h"><i>٥</i>تنبيهات للطلبة</div>
-        <ul class="x-rules">
-          <li>🏫 الحضور قبل الاختبار بنصف ساعة</li>
-          <li>👔 الزي العماني الرسمي والأدوات المدرسية</li>
-          <li>📵 يمنع إدخال الهواتف والساعات الذكية</li>
-          <li>🗺️ راجع الخرائط والأطالس والأحداث التاريخية المهمة</li>
-        </ul>
-      </section>
-    </div>
+    <div class="xg-wrap">${examGroups.map(groupHTML).join('')}</div>
+    <section class="x-sec">
+      <div class="x-sec-h"><i>!</i>تنبيهات للطلبة</div>
+      <ul class="x-rules row">
+        <li>🏫 الحضور قبل الاختبار بنصف ساعة</li>
+        <li>👔 الزي العماني الرسمي والأدوات المدرسية</li>
+        <li>📵 يمنع إدخال الهواتف والساعات الذكية</li>
+      </ul>
+    </section>
   `;
   stopExamTimer();
   tickExam();
@@ -959,43 +972,41 @@ function tickExam(){
   const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
   const p2 = n => String(n).padStart(2,'0');
   const hms = ms => { ms = Math.max(0, ms); const t = Math.floor(ms/1000); return {d:Math.floor(t/86400), str:`${p2(Math.floor((t%86400)/3600))}:${p2(Math.floor((t%3600)/60))}:${p2(t%60)}`}; };
-  const g = examGroups[0];
-  const st = examDate(g.startH, g.startM), en = examDate(g.endH, g.endM);
-  const arrive = new Date(st.getTime() - 30*60000);
-  let state, pct = 0, note = '', label, left;
-  if(now < st){
-    state = 'wait'; label = 'يبدأ الاختبار بعد'; left = st - now;
-    note = 'يرجى الحضور قبل موعد الاختبار بنصف ساعة على الأقل 🏫';
-  } else if(now < en){
-    state = 'live'; label = 'المتبقي لانتهاء الاختبار'; left = en - now;
-    pct = (now - st) / (en - st) * 100;
-    note = '🌍 بالتوفيق لأبنائنا الطلبة في اختبار الدراسات الاجتماعية 🌟';
-  } else {
-    state = 'done'; label = 'انتهى الاختبار'; left = 0; pct = 100;
-    note = 'انتهى وقت الاختبار ✅';
-  }
-  const labels = {wait:'لم يبدأ بعد', live:'جارٍ الآن', done:'انتهى الاختبار'};
-  document.getElementById('exStatus0').innerHTML = `<span class="exam-status ${state}"><span class="dot"></span>${labels[state]}</span>`;
-  document.getElementById('exGlass').classList.toggle('is-live', state==='live');
-  const h = hms(left);
-  document.getElementById('exRingLabel').textContent = label;
-  document.getElementById('exRingTime').textContent = state==='done' ? '✓' : h.str;
-  document.getElementById('exRingDays').textContent = (state==='wait' && h.d>0) ? `+ ${toAr(h.d)} ${h.d===1?'يوم':'أيام'}` : '';
-  document.getElementById('exRingPct').textContent = state==='live' ? `${toAr(Math.floor(pct))}٪ منقضٍ` : '';
   const C = 2*Math.PI*88;
-  document.getElementById('exRing').setAttribute('stroke-dashoffset', (C*(1-pct/100)).toFixed(2));
-  ['exStepA','exStepB','exStepC'].forEach(id=>{ const e=document.getElementById(id); if(!e.dataset.ic) e.dataset.ic = e.querySelector('.ex-dot').textContent; });
-  const stepState = (id, s) => { const e = document.getElementById(id); e.className = 'ex-step ' + s; e.querySelector('.ex-dot').textContent = s==='done' ? '✓' : e.dataset.ic; };
-  stepState('exStepA', now >= arrive ? 'done' : 'active');
-  stepState('exStepB', now >= st ? 'done' : (now >= arrive ? 'active' : 'pending'));
-  stepState('exStepC', now >= en ? 'done' : (now >= st ? 'active' : 'pending'));
-  document.getElementById('exPanelS0').classList.toggle('active', state==='wait');
-  document.getElementById('exPanelE0').classList.toggle('active', state==='live');
-  document.getElementById('exStart0').innerHTML = cdHTML(st - now);
-  document.getElementById('exEnd0').innerHTML = cdHTML(en - now);
-  document.getElementById('exBar0').style.width = pct.toFixed(1)+'%';
-  document.getElementById('exPct0').textContent = toAr(Math.floor(pct))+'٪';
-  document.getElementById('exNote0').textContent = note;
+  const labels = {wait:'لم يبدأ بعد', live:'جارٍ الآن', done:'انتهى الاختبار'};
+  examGroups.forEach(g => {
+    const k = g.key, $ = id => document.getElementById(id + '_' + k);
+    const st = examDate(g.startH, g.startM), en = examDate(g.endH, g.endM);
+    const arrive = new Date(st.getTime() - 30*60000);
+    let state, pct = 0, note = '', label, left;
+    if(now < st){
+      state = 'wait'; label = 'يبدأ الاختبار بعد'; left = st - now;
+      note = 'يرجى الحضور قبل موعد الاختبار بنصف ساعة على الأقل 🏫';
+    } else if(now < en){
+      state = 'live'; label = 'المتبقي لانتهاء الاختبار'; left = en - now;
+      pct = (now - st) / (en - st) * 100; note = g.luck;
+    } else {
+      state = 'done'; label = 'انتهى الاختبار'; left = 0; pct = 100; note = 'انتهى وقت الاختبار ✅';
+    }
+    const h = hms(left);
+    $('st').innerHTML = `<span class="exam-status ${state}"><span class="dot"></span>${labels[state]}</span>`;
+    document.getElementById('g_'+k).classList.toggle('is-live', state==='live');
+    $('rl').textContent = label;
+    $('rt').textContent = state==='done' ? '✓' : h.str;
+    $('rd').textContent = (state==='wait' && h.d>0) ? `+ ${toAr(h.d)} ${h.d===1?'يوم':'أيام'}` : '';
+    $('rp').textContent = state==='live' ? `${toAr(Math.floor(pct))}٪ منقضٍ` : '';
+    $('ring').setAttribute('stroke-dashoffset', (C*(1-pct/100)).toFixed(2));
+    $('ta').className = 'xt-i ' + (now >= arrive ? 'done' : 'active');
+    $('tb').className = 'xt-i ' + (now >= st ? 'done' : (now >= arrive ? 'active' : ''));
+    $('tc').className = 'xt-i ' + (now >= en ? 'done' : (now >= st ? 'active' : ''));
+    $('ps').classList.toggle('active', state==='wait');
+    $('pe').classList.toggle('active', state==='live');
+    $('cs').innerHTML = cdHTML(st - now);
+    $('ce').innerHTML = cdHTML(en - now);
+    $('bar').style.width = pct.toFixed(1)+'%';
+    $('pc').textContent = toAr(Math.floor(pct))+'٪';
+    $('nt').textContent = note;
+  });
 }
 function stopExamTimer(){
   if(examTimer){ clearInterval(examTimer); examTimer = null; }
