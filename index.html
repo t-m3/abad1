@@ -515,6 +515,26 @@
     .modal.exam-fit .xg .x-ring-t{font-size:1.55rem;}
     .modal.exam-fit .xg-t{font-size:1.25rem !important;}
     .modal.exam-fit .x-ring-box{width:100%;}
+    .xg.ar{--acc:#e8b04a;--neon:#f1c96a;border-top-color:#e8b04a;
+      background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='130' viewBox='0 0 200 130'%3E%0A%3Cg fill='%23f1c96a' fill-opacity='.10' font-family='Amiri%2CTraditional Arabic%2Cserif' font-weight='700'%3E%0A%3Ctext x='8' y='34' font-size='30'%3E%D8%A3%3C/text%3E%3Ctext x='62' y='58' font-size='24'%3E%D8%A8%3C/text%3E%3Ctext x='118' y='30' font-size='28'%3E%D8%AC%3C/text%3E%0A%3Ctext x='160' y='70' font-size='26'%3E%D8%AF%3C/text%3E%3Ctext x='20' y='96' font-size='26'%3E%D8%B9%3C/text%3E%3Ctext x='80' y='118' font-size='30'%3E%D8%B6%3C/text%3E%0A%3Ctext x='134' y='116' font-size='22'%3E%D9%82%3C/text%3E%3Ctext x='168' y='28' font-size='18'%3E%D9%86%3C/text%3E%3C/g%3E%0A%3Cg fill='none' stroke='%23f1c96a' stroke-opacity='.16' stroke-width='1'%3E%3Cpath d='M0 64H12M188 64H200'/%3E%3Cpath d='M100 62L106 68L100 74L94 68Z'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(150deg,rgba(96,30,42,.92),rgba(34,12,22,.98));border-color:rgba(232,176,74,.5);}
+    .xg.ar .xg-ico{font-family:Amiri,'Traditional Arabic',serif;font-weight:900;font-size:1.9rem;color:#f1c96a;background:rgba(232,176,74,.14);border-color:#e8b04a;}
+    .xg.ar .xg-g{color:#f6d98a;}
+    .xg.ar .xg-dur{border-color:#e8b04a;}.xg.ar .xg-dur b{color:#f6d98a;}
+    .xg.ar .xg-tag{color:#f6d98a;font-size:1.05rem;font-weight:900;}
+    .xg.ar .xg-deco{right:14px;bottom:-70px;font-family:Amiri,'Traditional Arabic',serif;font-weight:900;font-size:330px;color:#f1c96a;opacity:.07;}
+    .xg.ar .xg-deco.tl::before{content:"ض";position:absolute;left:-10px;top:-90px;font-family:Amiri,'Traditional Arabic',serif;font-weight:900;font-size:260px;color:#f1c96a;opacity:.06;line-height:1;}
+    .xg.ar .x-ring .prg{filter:drop-shadow(0 0 8px rgba(232,176,74,.7));}
+    .modal.exam-fit .xg-wrap.one{grid-template-columns:1fr !important;}
+    .modal.exam-fit .xg-wrap.one .xg-body{grid-template-columns:300px 1fr !important;gap:26px;align-items:center;}
+    .modal.exam-fit .xg-wrap.one .xg .x-ring{width:270px;}
+    .modal.exam-fit .xg-wrap.one .xg .x-ring-t{font-size:2rem;}
+    .modal.exam-fit .xg-wrap.one .xg-t{font-size:1.9rem !important;}
+    .modal.exam-fit .xg-wrap.one .xg-g{font-size:1rem;}
+    .modal.exam-fit .xg-wrap.one .xg-ico{width:60px;height:60px;}
+    .modal.exam-fit .xg-wrap.one .cd-box b{font-size:2.2rem;}
+    .modal.exam-fit .xg-wrap.one .cd-title{font-size:1rem;}
+    .modal.exam-fit .xg-wrap.one .xt-i{font-size:.9rem;padding:8px;}
+    .modal.exam-fit .xg-wrap.one .xt-i b{font-size:1.2rem;}
     @media(max-width:900px){.xg-body{grid-template-columns:1fr;}.xg .x-ring{margin:0 auto;}.xg-t{font-size:1rem;}.xg-ico{display:none;}}
     @media(max-width:560px){.xg-wrap{grid-template-columns:1fr;}}
     @media(min-width:721px) and (max-height:700px){
@@ -926,20 +946,12 @@ function openModal(i){
   document.body.style.overflow = 'hidden';
 }
 /* ===== توقيت الاختبار ===== */
-const EXAM_DATE = '2026-12-23'; /* الأربعاء 23/12 — بتوقيت مسقط (+04:00) */
+const EXAM_DATE = '2026-12-24'; /* الخميس 24/12 — بتوقيت مسقط (+04:00) */
 const examGroups = [
-  {key:'en56', cls:'eng', icon:'Aa', subject:'اللغة الإنجليزية', grades:'الصفان: الخامس · السادس',
-   startH:8, startM:0, endH:9, endM:30, startTxt:'٨:٠٠ ص', endTxt:'٩:٣٠ ص', arriveTxt:'٧:٣٠ ص', durTxt:'ساعة ونصف',
-   luck:'🔤 بالتوفيق لأبنائنا طلبة الصفين الخامس والسادس في اختبار اللغة الإنجليزية 🌟',
-   deco:'Aa', tag:'English Language Exam — Grades 5 & 6', g:['#1f6fd6','#5bc0ff','#cfeaff']},
-  {key:'en78', cls:'eng e78', icon:'Bb', subject:'اللغة الإنجليزية', grades:'الصفان: السابع · الثامن',
+  {key:'ar', cls:'ar', icon:'أ', subject:'اللغة العربية', grades:'جميع الصفوف: الخامس · السادس · السابع · الثامن · التاسع',
    startH:8, startM:0, endH:10, endM:0, startTxt:'٨:٠٠ ص', endTxt:'١٠:٠٠ ص', arriveTxt:'٧:٣٠ ص', durTxt:'ساعتان',
-   luck:'📖 بالتوفيق لأبنائنا طلبة الصفين السابع والثامن في اختبار اللغة الإنجليزية 🌟',
-   deco:'\u201C', tag:'English Language Exam — Grades 7 & 8', g:['#5b3fd1','#a78bfa','#e6dcff']},
-  {key:'chem', cls:'chem', icon:'<span class="el"><i>6</i>C</span>', subject:'الكيمياء', grades:'الصف التاسع',
-   startH:8, startM:0, endH:9, endM:30, startTxt:'٨:٠٠ ص', endTxt:'٩:٣٠ ص', arriveTxt:'٧:٣٠ ص', durTxt:'ساعة ونصف',
-   luck:'⚗️ بالتوفيق لأبنائنا طلبة الصف التاسع في اختبار الكيمياء 🌟',
-   deco:'', tag:'Chemistry Exam — Grade 9', g:['#0f766e','#5eead4','#d9f99d']}
+   luck:'📖 بالتوفيق لأبنائنا الطلبة في اختبار اللغة العربية 🌟',
+   deco:'ع', tag:'لُغَةُ الضَّادِ .. لُغَتُنَا وَهُوِيَّتُنَا', g:['#9a2f3f','#e8b04a','#fff1c9']}
 ];
 let examTimer = null;
 
@@ -1013,10 +1025,10 @@ function openExamTiming(){
       <div class="x-bar-l">
         <div class="x-ico">📝</div>
         <div>
-          <div class="x-title">جدول اختبارات يوم الأربعاء</div>
+          <div class="x-title">جدول اختبارات يوم الخميس</div>
           <div class="x-sub">مدرسة عباد بن بشر للتعليم الأساسي (٥-٩)</div>
         </div>
-        <div class="x-chip">📅 الأربعاء ٢٣ / ١٢ / ٢٠٢٦</div>
+        <div class="x-chip">📅 الخميس ٢٤ / ١٢ / ٢٠٢٦</div>
       </div>
       <div class="x-bar-r">
         <div class="xz" title="تكبير / تصغير"><button onclick="examZoomBy(-0.1)" aria-label="تصغير">−</button><button class="xz-v" id="xzVal" onclick="examZoomReset()" title="ملاءمة الشاشة">١٠٠٪</button><button onclick="examZoomBy(0.1)" aria-label="تكبير">+</button></div>
@@ -1024,7 +1036,7 @@ function openExamTiming(){
         <button class="exam-back" onclick="stopExamTimer(); openModal(${examIdx})">→ رجوع</button>
       </div>
     </div>
-    <div class="xg-wrap">${examGroups.map(groupHTML).join('')}</div>
+    <div class="xg-wrap ${examGroups.length===1 ? 'one' : ''}">${examGroups.map(groupHTML).join('')}</div>
     <section class="x-sec x-alert">
       <div class="x-sec-h"><i>!</i>تنبيهات للطلبة</div>
       <ul class="x-rules row">
